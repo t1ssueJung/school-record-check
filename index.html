@@ -52,21 +52,36 @@ h2,.guide h2{font-size:21px}.guide{padding:22px;background:#f5f6f9}.step,.upload
 .wordmark i::after{content:"";position:absolute;bottom:-6px;right:-7px;width:10px;height:3px;background:var(--blue);transform:rotate(45deg)}
 @media(max-width:560px){.masthead-inner{flex-wrap:wrap;gap:0}.wordmark{margin-top:10px}.masthead nav{width:100%;gap:18px}.masthead .nav{padding:9px 0}}
 
-#upload-area .card-heading h1{font-size:20px}.masthead .wordmark{font-size:22px}.results{margin-top:0}.issue-word{color:#a31c22;background:#fff0ee;text-decoration:underline;text-underline-offset:3px}.needs-edit{border-left:4px solid #a31c22}@media(max-width:700px){#upload-area .card-heading h1,.masthead .wordmark{font-size:18px}}
+.masthead .wordmark{font-size:22px}
+@media(max-width:560px){.masthead .wordmark{font-size:18px}}
+.stage-label{font-size:14px;font-weight:700;color:#35499a;margin:0 0 8px}
+#upload-area{padding-top:14px}.file-picker{position:absolute;opacity:0;width:1px;height:1px;padding:0;border:0}
+
+.results{margin-top:0}#analyze{margin:12px 0}#to-attach{margin:8px 0}
+@media(max-width:700px){main{padding-top:16px}.drop{padding:14px}.upload-icon{margin-bottom:6px}#upload-area .card-heading{margin-bottom:12px}}
+.issue-word{color:#941c24;background:#fff0ee;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;font-weight:700}.issue-note,.needs-edit .badge{color:#941c24;background:#fff0ee;font-weight:700}.issue-note{font-size:.85em;padding:2px 6px}.finding.needs-edit{border-left:4px solid #b52a34}.needs-edit h3{color:#8e202a}
+
+#upload-area .card-heading h1{font-size:20px;line-height:1.35;letter-spacing:-.03em}
+@media(max-width:700px){#upload-area .card-heading h1{font-size:18px}}
 </style></head><body>
 <header class="masthead"><div class="masthead-inner"><a class="wordmark" href="./" aria-label="일람표 돋보기 홈"><i aria-hidden="true"></i>일람표 돋보기</a><nav aria-label="주 메뉴"><button class="nav active" data-view="review">종합일람표 검토</button><button class="nav" data-view="rules">점검 기준</button><button class="nav" data-view="help">이용 안내</button></nav></div></header><div class="shell"><main>
-<section id="review-view"><div id="attach-stage"><p class="edition" style="color:#35499a">2026학년도 · 초등학교</p><div class="workspace"><div class="left-col"><section class="card upload-card" id="upload-area"><div class="card-heading"><h1>종합일람표 첨부</h1><button class="text-btn" id="sample">예시로 체험</button></div><label class="drop" id="drop"><input type="file" id="file" accept=".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.hwp,.hwpx,.txt" hidden><span class="upload-icon">↥</span><b>파일을 여기에 놓거나 클릭해 주세요</b><span>PDF · Word · Excel · PowerPoint · 한글</span><small>한 번에 1개 · 최대 20MB · 텍스트가 있는 문서</small></label><div id="file-status" role="status" class="file-status">파일을 첨부하면 추출한 내용을 먼저 확인할 수 있습니다.</div><button class="primary" id="analyze">종합일람표 점검 시작</button><p class="muted">상단·하단의 학교명 / 출력 일시 / IP / 출력자 형식 정보는 점검·보고서에서 자동 제외합니다.</p><details id="text-details"><summary>직접 붙여넣기 / 추출한 원문 확인</summary><p class="muted">학생별로 ‘학생: 이름’ 행을 넣고, ‘국어: 내용’처럼 영역과 내용을 한 줄에 작성하면 누락 점검이 더 정확합니다. 제공하신 종합일람표 양식은 학생별 열과 다음 페이지의 이어지는 내용을 연결합니다. 창체는 자율자치→동아리→진로 순서를 참고해 읽습니다. (○○부)로 시작하는 동아리와 영역명 없이 서술된 자율자치 활동도 찾으며, 관련 내용이 보이지 않는 영역은 수정 검토로 표시합니다. 자동 분리되지 않으면 아래 원문을 정리해 주세요.</p><textarea autocomplete="off" spellcheck="false" id="source" placeholder="학생: 예시학생&#10;국어: 읽기 활동에서 자신의 생각을 근거와 함께 설명함.&#10;자율·자치활동: ...&#10;행동특성 및 종합의견: ..."></textarea></details><div class="upload-footer"><span>◇ 서버에 파일을 저장하지 않습니다</span><button id="clear" class="text-btn">내용 지우기</button></div></section>
-</div><div class="right-col"><section class="card guide"><div class="guide-icon">✦</div><h2>이런 부분을 살펴봐요</h2><p class="muted">작은 표기부터 학생의 성장까지</p><ul><li><span class="checkmark">✓</span><div><b>학년별 필수 교과</b><p>교과와 영역별 내용의 누락 여부</p></div></li><li><span class="checkmark">✓</span><div><b>구체적인 변화와 성장</b><p>활동 목표 나열, 추상적인 표현 확인</p></div></li><li><span class="checkmark">✓</span><div><b>기재에 유의할 표현</b><p>대회·수상, 영문과 특수문자 등</p></div></li><li><span class="checkmark">✓</span><div><b>맞춤법과 문장 마무리</b><p>자주 틀리는 표현과 온점 확인</p></div></li></ul><div class="tip"><b>선생님, 확인해 주세요</b><p>스캔본·암호 문서와 복잡한 표는 원문 추출이 제한될 수 있어요. 추출 내용이 원본과 같은지 먼저 살펴보세요.</p></div></section><section class="reference"><span class="book">▥</span><div><b>2026학년도 공식 기재요령</b><p>교육부 · 초등학교</p><a href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=316&boardSeq=105372&lev=0&m=030215" target="_blank" rel="noopener">공식 자료 열기 ↗</a></div></section><p class="right-note">기준 확인일 2026.12.03.<br>새 학년도 기준은 자동 갱신되지 않습니다.</p></div></div>
-</div><section id="results" hidden class="results"><div class="title-row"><div><div class="eyebrow">REVIEW RESULTS</div><h2 tabindex="-1">검토 결과</h2><button class="secondary" id="to-attach">파일·원문으로 돌아가기</button><p id="result-info" class="muted"></p></div><div class="export-controls"><label for="export-format">저장 형식</label><select id="export-format"><option value="xlsx">Excel (.xlsx)</option><option value="docx">Word (.docx)</option><option value="hwp">한글 (.hwp)</option><option value="hml">한글 XML (.hml)</option><option value="txt">텍스트 (.txt)</option></select><button id="export" class="secondary">검토 결과 저장하기</button></div></div><p class="muted">Excel(.xlsx), Word(.docx), 한글(.hwp) 형식으로 저장할 수 있습니다. 선택한 파일은 이 기기에만 내려받습니다.</p><div id="stats" class="stats"></div><div class="result-toolbar"><div id="filters"><button class="filter active" data-filter="all">전체</button><button class="filter" data-filter="수정 검토">수정 검토</button><button class="filter" data-filter="확인 필요">확인 필요</button><button class="filter" data-filter="교사 확인">교사 확인</button></div><input id="search" placeholder="학생·영역·내용 검색" aria-label="검토 결과 검색"></div><div class="view-buttons" role="group" aria-label="결과 보기"><strong>결과 보기</strong><button type="button" data-view-mode="all" aria-pressed="true">전체 보기</button><button type="button" data-view-mode="student" aria-pressed="false">학생별 보기</button><button type="button" data-view-mode="title" aria-pressed="false">검토 사항별 보기</button></div><div id="result-list"></div></section></section>
+<section id="review-view"><div id="attach-stage"><p class="stage-label">1 / 2 · 2026학년도 초등학교</p><div class="workspace"><div><section class="card upload-card" id="upload-area"><div class="card-heading"><h1 tabindex="-1">종합일람표 첨부</h1><button class="text-btn" id="sample">예시로 체험</button></div><label class="drop" id="drop"><input type="file" id="file" accept=".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.hwp,.hwpx,.txt" class="file-picker"><span class="upload-icon">↥</span><b>파일을 여기에 놓거나 클릭해 주세요</b><span>PDF · Word · Excel · PowerPoint · 한글</span><small>한 번에 1개 · 최대 20MB · 텍스트가 있는 문서</small></label><div id="file-status" role="status" class="file-status">파일을 첨부하면 추출한 내용을 먼저 확인할 수 있습니다.</div><button id="analyze" class="primary">종합일람표 점검 시작</button><p class="muted">상단·하단의 학교명 / 출력 일시 / IP / 출력자 형식 정보는 점검·보고서에서 자동 제외합니다.</p><details id="text-details"><summary>직접 붙여넣기 / 추출한 원문 확인</summary><p class="muted">학생별로 ‘학생: 이름’ 행을 넣고, ‘국어: 내용’처럼 영역과 내용을 한 줄에 작성하면 누락 점검이 더 정확합니다. 제공하신 종합일람표 양식은 학생별 열과 다음 페이지의 이어지는 내용을 연결합니다. 창체는 자율자치→동아리→진로 순서를 참고해 읽습니다. (○○부)로 시작하는 동아리와 영역명 없이 서술된 자율자치 활동도 찾으며, 관련 내용이 보이지 않는 영역은 수정 검토로 표시합니다. 자동 분리되지 않으면 아래 원문을 정리해 주세요.</p><textarea autocomplete="off" spellcheck="false" id="source" placeholder="학생: 예시학생&#10;국어: 읽기 활동에서 자신의 생각을 근거와 함께 설명함.&#10;자율·자치활동: ...&#10;행동특성 및 종합의견: ..."></textarea></details><div class="upload-footer"><span>◇ 서버에 파일을 저장하지 않습니다</span><button id="clear" class="text-btn">내용 지우기</button></div></section><div class="notice"><span>ⓘ</span><div><b>공식 기재요령과 학교 자체 기준을 구분해 점검합니다.</b><p>형식·누락·의심 표현을 찾아드리는 보조 도구입니다. 문맥과 실제 관찰 사실은 선생님이 최종 확인해 주세요.</p></div><button id="see-rules">기준 보기</button></div></div><div class="right-col"><section class="card guide"><div class="guide-icon">✦</div><h2>이런 부분을 살펴봐요</h2><p class="muted">작은 표기부터 학생의 성장까지</p><ul><li><span class="checkmark">✓</span><div><b>학년별 필수 교과</b><p>교과와 영역별 내용의 누락 여부</p></div></li><li><span class="checkmark">✓</span><div><b>구체적인 변화와 성장</b><p>활동 목표 나열, 추상적인 표현 확인</p></div></li><li><span class="checkmark">✓</span><div><b>기재에 유의할 표현</b><p>대회·수상, 영문과 특수문자 등</p></div></li><li><span class="checkmark">✓</span><div><b>맞춤법과 문장 마무리</b><p>자주 틀리는 표현과 온점 확인</p></div></li></ul><div class="tip"><b>선생님, 확인해 주세요</b><p>스캔본·암호 문서와 복잡한 표는 원문 추출이 제한될 수 있어요. 추출 내용이 원본과 같은지 먼저 살펴보세요.</p></div></section><section class="reference"><span class="book">▥</span><div><b>2026학년도 공식 기재요령</b><p>교육부 · 초등학교</p><a href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=316&boardSeq=105372&lev=0&m=030215" target="_blank" rel="noopener">공식 자료 열기 ↗</a></div></section><p class="right-note">기준 확인일 2026.12.03.<br>새 학년도 기준은 자동 갱신되지 않습니다.</p></div></div></div><section id="results" hidden class="results"><div class="title-row"><div><p class="stage-label">2 / 2 · 검토 결과</p><h2 tabindex="-1">검토 결과</h2><button id="to-attach" class="secondary">파일·원문으로 돌아가기</button><p id="result-info" class="muted"></p></div><div class="export-controls"><label for="export-format">저장 형식</label><select id="export-format"><option value="xlsx">Excel (.xlsx)</option><option value="docx">Word (.docx)</option><option value="hwp">한글 (.hwp)</option><option value="hml">한글 XML (.hml)</option><option value="txt">텍스트 (.txt)</option></select><button id="export" class="secondary">검토 결과 저장하기</button></div></div><p class="muted">Excel(.xlsx), Word(.docx), 한글(.hwp) 형식으로 저장할 수 있습니다. 선택한 파일은 이 기기에만 내려받습니다.</p><div id="stats" class="stats"></div><div class="result-toolbar"><div id="filters"><button class="filter active" data-filter="all">전체</button><button class="filter" data-filter="수정 검토">수정 검토</button><button class="filter" data-filter="확인 필요">확인 필요</button><button class="filter" data-filter="교사 확인">교사 확인</button></div><input id="search" placeholder="학생·영역·내용 검색" aria-label="검토 결과 검색"></div><div class="view-buttons" role="group" aria-label="결과 보기"><strong>결과 보기</strong><button type="button" data-view-mode="all" aria-pressed="true">전체 보기</button><button type="button" data-view-mode="student" aria-pressed="false">학생별 보기</button><button type="button" data-view-mode="title" aria-pressed="false">검토 사항별 보기</button></div><div id="result-list"></div></section></section>
 <section id="rules-view" hidden><div class="eyebrow">REVIEW STANDARD</div><h1>점검 기준 안내</h1><p class="subtitle">공식 자료와 선생님의 자체 검토 기준을 함께 살펴봅니다.</p><div class="card rules-card" id="rule-content"></div></section>
-<section id="help-view" hidden><div class="eyebrow">HELP</div><h1>차근차근 시작해 보세요.</h1><div class="card rules-card"><h2>파일을 확인하고, 내용을 검토하세요.</h2><p>문서를 첨부하고 점검 시작을 누르세요. 추출된 원문을 확인한 후 점검을 시작합니다. 여러 학생은 ‘학생: 이름’ 행으로 분리할 수 있습니다. 결과의 원문 위치와 제안을 대조하고 ‘확인 완료’를 표시하세요.</p><h2>파일 형식 안내</h2><p>PDF(텍스트), DOCX, XLS/XLSX, PPTX, HWP 5.x, 한글 XML(HWPML), HWPX의 텍스트 추출을 시도합니다. 구형 DOC/PPT는 정확한 추출을 보장할 수 없어 DOCX/PPTX 또는 텍스트 PDF로 변환이 필요합니다. 이미지 스캔본의 OCR과 암호 문서 해제는 지원하지 않습니다. 표의 셀과 학생 구분이 유실되면 직접 정리해 주세요.</p><h2>검토 범위</h2><p>규칙 기반 점검입니다. 맞춤법 검사는 자주 틀리는 표현 목록에 한정되며, 모든 문법 오류를 찾는 인공지능 교정은 아닙니다. 성장은 표현 단서만 확인하고, 실제 활동·서술의 사실 여부는 교사가 확인합니다. 발견 사항이 없더라도 적합성을 보증하지 않습니다.</p><h2>개인정보와 보관</h2><p>첨부한 생활기록부 원문과 검토 내용은 현재 페이지의 메모리에서만 처리하며 서버·로컬 저장소·세션 저장소·IndexedDB에 저장하지 않습니다. 새로고침, 탭 닫기, 다른 페이지로 이동 시 원문·파일 선택·검토 결과·검색·확인 표시를 비우고 뒤로 가기로 돌아와도 복원하지 않습니다. 단순한 탭 전환은 검토 중인 내용을 유지합니다. ‘검토 결과 저장하기’를 직접 누른 경우에만 보고서가 기기에 저장됩니다. 첨부 전부터 기기에 있던 원본과 직접 내려받은 보고서는 이 페이지가 삭제하지 않습니다. 파일 해석 라이브러리는 외부 CDN에서 불러옵니다.</p><button class="secondary" id="back">검토실로 돌아가기</button></div></section>
-<footer><span><b>일람표 돋보기</b> &nbsp; 초등학교 종합일람표 검토</span><span>초등학교 생활기록부 자체 검토 도우미 · 수정판 2026.12.04.5</span></footer></main></div><script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script><script src="https://cdn.jsdelivr.net/npm/fflate@0.8.2/umd/index.js"></script><script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script><script>(function(root){
+<section id="help-view" hidden><div class="eyebrow">HELP</div><h1>차근차근 시작해 보세요.</h1><div class="card rules-card"><h2>파일을 확인하고, 내용을 검토하세요.</h2><p>종합일람표를 첨부하거나 원문을 붙여넣으세요. 추출된 원문을 확인한 후 점검을 시작합니다. 여러 학생은 ‘학생: 이름’ 행으로 분리할 수 있습니다. 결과의 원문 위치와 제안을 대조하고 ‘확인 완료’를 표시하세요.</p><h2>파일 형식 안내</h2><p>PDF(텍스트), DOCX, XLS/XLSX, PPTX, HWP 5.x, 한글 XML(HWPML), HWPX의 텍스트 추출을 시도합니다. 구형 DOC/PPT는 정확한 추출을 보장할 수 없어 DOCX/PPTX 또는 텍스트 PDF로 변환이 필요합니다. 이미지 스캔본의 OCR과 암호 문서 해제는 지원하지 않습니다. 표의 셀과 학생 구분이 유실되면 직접 정리해 주세요.</p><h2>검토 범위</h2><p>규칙 기반 점검입니다. 맞춤법 검사는 자주 틀리는 표현 목록에 한정되며, 모든 문법 오류를 찾는 인공지능 교정은 아닙니다. 성장은 표현 단서만 확인하고, 실제 활동·서술의 사실 여부는 교사가 확인합니다. 발견 사항이 없더라도 적합성을 보증하지 않습니다.</p><h2>개인정보와 보관</h2><p>첨부한 생활기록부 원문과 검토 내용은 현재 페이지의 메모리에서만 처리하며 서버·로컬 저장소·세션 저장소·IndexedDB에 저장하지 않습니다. 새로고침, 탭 닫기, 다른 페이지로 이동 시 원문·파일 선택·검토 결과·검색·확인 표시를 비우고 뒤로 가기로 돌아와도 복원하지 않습니다. 단순한 탭 전환은 검토 중인 내용을 유지합니다. ‘검토 결과 저장하기’를 직접 누른 경우에만 보고서가 기기에 저장됩니다. 첨부 전부터 기기에 있던 원본과 직접 내려받은 보고서는 이 페이지가 삭제하지 않습니다. 파일 해석 라이브러리는 외부 CDN에서 불러옵니다.</p><button class="secondary" id="back">검토실로 돌아가기</button></div></section>
+<footer><span><b>일람표 돋보기</b> &nbsp; 초등학교 종합일람표 검토</span><span>초등학교 생활기록부 자체 검토 도우미 · 수정판 2026.12.05.2</span></footer></main></div><script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script><script src="https://cdn.jsdelivr.net/npm/fflate@0.8.2/umd/index.js"></script><script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script><script>(function(root){
 const names=['자율·자치활동','동아리활동','진로활동'];
 const club=/[（(]\s*[^()（）\n]{1,40}?부\s*[）)]|(?:합창|합주|방송|독서|도서|과학|미술|음악|연극|영화|영어|축구|농구|배구|배드민턴|탁구|댄스|무용|코딩|로봇|만화|공예|종이접기|수예|보드게임|생태|환경|오케스트라|관현악|풍물|국악)(?:부|반|클럽)|동아리(?:활동)?|스포츠\s*클럽/;
 // Registration entries separate passages and carry no club narrative.
 const registeredClub=/[（(]\s*[^()（）:：]{1,65}[:：]\s*(?:학교\s*교육\s*계획에\s*따른\s*청소년\s*단체|(?:방과\s*후\s*)?학교\s*스포츠\s*클럽)\s*[）)]/;
 
-const career=/(?:나의|내|자신의)\s*꿈(?:인|은|이|을|과)|(?:미래|장래)(?:의|에)\s*(?:목표를\s*세우|하고\s*싶은\s*일)|(?:자신이|내가)\s*(?:잘하는|좋아하는)\s*(?:것|일).{0,24}(?:흥미를\s*느끼는\s*분야|잘하는\s*일)|(?:주변|여러|다양한)\s*사람들이\s*하는\s*일의\s*(?:가치|소중함|중요성)|일에\s*대한\s*(?:바른|올바른)\s*태도|성격\s*유형\s*검사|진로|직업|장래\s*희망|꿈(?:을|과|에|의|찾|발표|설계)|미래의\s*(?:나|모습)|적성\s*(?:검사|탐색|이해)|나의\s*(?:흥미|강점|장점)|자신의\s*(?:흥미|강점|적성)|직장인\s*인터뷰/;
+// Match the object of reflection as well as the activity. A character or a tool can also have a personality or pros and cons.
+const selfKnowledge=/(?:(?:자신|스스로|나|본인|자기)(?:의|이|가|는|를)?\s*(?:성격(?:적\s*특성|의\s*특징)?|장\s*[·ㆍ]?\s*단점|장점과\s*단점|강점과\s*(?:약점|보완점)|강약점|기질|성향)|자기\s*이해)(?=[^.!?。]{0,45}(?:파악|이해|탐색|알아|돌아|살펴|발견|인식|표현|정리|분석|생각|설명|소개|찾|깨달|수용))/;
+// A sentence can omit its subject when the observation starts with a self-assessment.
+const implicitSelf=/(?:^|(?<=[.!?。\n]))\s*(?:장단점|장점과\s*단점|성격(?:적\s*특성)?|강점과\s*약점)(?:을|를|에\s*대해)?\s*(?:스스로\s*|구체적으로\s*)?(?=파악|이해|탐색|분석|돌아|알아|살펴)/;
+const workValues=/(?:일|노동|직업)(?:에\s*(?:대한|대해\s*가지는)|의|을\s*통해\s*얻는)\s*(?:자신의\s*|바른\s*|올바른\s*)?(?:가치관|가치|의미|보람|소중함|중요성)|(?:주변|여러|다양한)\s*사람들이\s*하는\s*일의\s*(?:가치|소중함|중요성)|일에\s*대한\s*(?:바른|올바른)\s*태도/;
+const goals=/(?:나의|내|자신의)\s*꿈(?:인|은|이|을|과)|(?:미래|장래)(?:의|에)\s*(?:목표를\s*세우|하고\s*싶은\s*일)|(?:자신이|내가)\s*(?:잘하는|좋아하는)\s*(?:것|일)[^.!?。]{0,24}(?:흥미를\s*느끼는\s*분야|잘하는\s*일)/;
+const legacyCareer=/성격\s*유형\s*검사|진로|직업|장래\s*희망|꿈(?:을|과|에|의|찾|발표|설계)|미래의\s*(?:나|모습)|적성\s*(?:검사|탐색|이해)|나의\s*(?:흥미|강점|장점)|자신의\s*(?:흥미|강점|적성)|직장인\s*인터뷰/;
+const career=new RegExp([selfKnowledge,implicitSelf,workValues,goals,legacyCareer].map(rule=>rule.source).join('|'));
 const autonomy=/학급운영|규칙(?:을)?제정|공동체생활.{0,20}약속|다문화(?:이해)?교육|문화적다양성|자율[·ㆍ]?자치|자율활동|자치활동|학급(?:회의|회|규칙|약속|자치|임원|역할)|학급의(?:규칙|약속)|학급에서.{0,20}(?:규칙|약속|역할)|학급을위해|학생(?:회|자치)|전교(?:회|임원)|(?:학급|전교|학생회|임원)(?:선거|선출)|1인1역|일인일역|학교(?:폭력|행사)|(?:안전|인성|인권|다문화|장애이해|성평등|민주|보건|건강|환경|디지털시민|정보통신윤리|재난|교통|통일|독도|생명존중|성폭력예방|흡연예방|약물오남용예방|인터넷중독예방|정보보호|개인정보보호|저작권|경제금융)교육|(?:화재|지진|재난)(?:대피|대응|예방)|대피훈련|심폐소생|응급처치|생존수영|물놀이안전|교통안전|보행안전|친구사랑|친구사랑주간|학교폭력예방|사이버폭력예방|생명존중|장애인의날|세계시민|민주시민|입학식|졸업식|시업식|종업식|개학식|수료식|학예회|현장체험|수학여행|수련활동|어울림한마당|운동회|체육행사|학급공동체|공동체의(?:규칙|약속)|학급문제|의견을모아.{0,12}(?:결정|해결)|다수결|학급의일/;
 function payload(text){return text.replace(/(?:자율\s*[·ㆍ]?\s*자치(?:활동)?|자율활동|자치활동|동아리활동|진로활동)\s*[:：]?\s*/g,'').replace(/[（(][^()（）\n]{1,40}?부[）)]/g,'').replace(/[\s:：/·ㆍ.,;()（）-]/g,'');}
 function meaningful(text){const p=payload(text).replace(/\d+(?:학기|시간|회|차시|년|월|일)?/g,'').replace(/^(?:시간|누계|참여시간)$/,'');return !!p&&!/^(?:(?:활동)?내용)?(?:없음|미기재|미입력|미실시|누락)$/.test(p);}
@@ -78,16 +93,12 @@ function analyze(text){
  const search=new RegExp(career.source,'g');for(const m of text.matchAll(search)){let pos=sentenceStart(text,m.index);if(cm&&pos<=cm.index&&m.index>=cm.index+cm[0].length&&!meaningful(text.slice(cm.index+cm[0].length,m.index)))pos=m.index;if(!cm||pos>cm.index){careerStart=pos;break;}}
  // Order locates candidate passages. A position or a bare title is never evidence.
  const selfEnd=Math.min(cm?.index??text.length,careerStart<0?text.length:careerStart);
- const self=markedClub?text.slice(0,markedClub.index).replaceAll('\u241e',' '):text.slice(0,selfEnd).split('\u241e')[0];
+ const self=text.slice(0,selfEnd).split('\u241e')[0];
  const clubText=cm?text.slice(cm.index,careerStart>cm.index?careerStart:text.length).split('\u241e')[0]:'';
  const careerText=careerStart>=0?text.slice(careerStart).replaceAll('\u241e',' '):'';
- // Across exports, spaces and particles can vary inside the same activity description.
- const schoolLife=/(?:학급|우리반|공동체).{0,50}(?:생활.{0,30}(?:규칙|약속)|역할분담|규칙|약속|회의|운영)|(?:사이버|온라인).{0,30}(?:고운말|바른말|언어예절)|아동학대|성폭력.{0,30}(?:유형|예방|신고|대처)|스마트폰.{0,30}(?:과의존|사용태도)|장애인.{0,40}(?:배려|이해|입장)/;
- // A written observation preceding a distinct career sentence occupies the autonomy section.
- const positionalObservation=careerStart>0 && !cm && /[가-힣]{2,}(?:함|음|됨|임|짐|봄|다|힘|킴|씀|름|춤)[.!?。]?\s*$/.test(self.trim());
  const normalized=self.replace(/[\s·ㆍ/]/g,'');
  const present={
-  [names[0]]:meaningful(self)&&(positionalObservation||autonomy.test(normalized)||schoolLife.test(normalized)||!!markedClub&&/[가-힣]/.test(payload(self).replace(/(?:학년도|학년|학기|시간|누계|창의적체험활동|자율자치|동아리|진로)/g,''))),
+  [names[0]]:meaningful(self)&&(autonomy.test(normalized)||!!markedClub&&/[가-힣]/.test(payload(self))||/아동학대|성폭력|스마트폰과의존|장애인.{0,30}배려|사이버.{0,20}고운말/.test(normalized)||!cm&&careerStart>0&&/[가-힣](?:함|음|됨|임|짐|봄|다|힘|킴|씀|름|춤)[.!?。]?\s*$/.test(self.trim())),
   [names[1]]:!!cm&&meaningful(clubText.slice(cm[0].length)),
   [names[2]]:meaningful(careerText)&&meaningful(careerText.replace(career,''))&&career.test(careerText)
  };
@@ -116,56 +127,110 @@ function subjectTrait(text){
  return text.split(/[.!?。\n]/).some(sentence=>/(?:국어|수학|사회|도덕|과학|실과|체육|음악|미술|영어|바른\s*생활|슬기로운\s*생활|즐거운\s*생활|읽기|독서|글쓰기|글을\s*쓰|계산|연산|수\s*감각|수학\s*문제|실험|관찰|탐구|운동|달리기|공놀이|줄넘기|구기|노래|가창|합창|악기|연주|그림|그리기|색칠|만들기|조형|춤|무용)/.test(sentence)&&/(?:즐|좋아|흥미|관심|참여|성실|집중|적극|능력|재능|소질|뛰어|우수|풍부|창의|섬세|정확|능숙|잘|특기|강점|꾸준|노력|성장|발전|향상|자신감|표현|설명|해결|협력|완성|발휘)/.test(sentence));
 }
 
-
+// Conservative local rules. Check inflected forms and keep ambiguous readings separate.
+const spellingPairs=[
+ ['됬','됐'],['몇일','며칠'],['역활','역할'],['어의없','어이없'],['왠만','웬만'],
+ ['설겆이','설거지'],['오랫만','오랜만'],['뵈요','봬요'],['되요','돼요'],
+ ['할께','할게'],['갈께','갈게'],['할려고','하려고'],['할려는','하려는'],
+ ['깨닳','깨달'],['어떻해','어떡해'],
+ ['일일히','일일이'],['곰곰히','곰곰이'],['꼼꼼이','꼼꼼히'],['열심이 참여','열심히 참여'],
+ ['꾸준희','꾸준히'],['서슴치','서슴지'],['치뤘','치렀'],
+ ['맞추법','맞춤법'],['희안','희한']
+];
+const spacingChecks=[
+ // Require an inflected predicate and an existence verb, avoiding words such as 선수 and 수업.
+ [/([가-힣]*[갈낼될들볼쓸울일줄질킬풀할힐칠실]|읽을|먹을|찾을|받을|있을|없을|배울|만들|알)[ ]*수[ ]*(있|없)(음|었|으|는|게|다|고|지|어|도|기|도록|습니다|으며|을)/gu,
+  (m,verb,exist,ending)=>verb+' 수 '+exist+ending],
+ [/(하는|되는|있는|없는|한|된|인)것(을|이|은|도|에|과|으로|처럼|만|임)/gu,
+  (m,ending,particle)=>ending+' 것'+particle],
+ [/(배운|익힌|정한|약속한|계획한)대로/gu,(m,ending)=>ending+' 대로'],
+ [/(활동|수업|발표|연습|회의|실험|토의|놀이)중(에는|에도|에|이다|임|인|이었다|이었)/gu,
+  (m,noun,ending)=>noun+' 중'+ending],
+ [/(참여|협력|발표|표현|연습|도전|노력)할때/gu,(m,noun)=>noun+'할 때'],
+ [/(참여|협력|발표|표현|연습|도전|노력)할뿐/gu,(m,noun)=>noun+'할 뿐']
+];
 function checkKorean(content){
- const found=checkKoreanBase(content);
- const add=(index,bad,good,title,tip)=>{
-  if(found.some(issue=>issue.original===bad&&issue.excerpt.includes(bad)))return;
-  found.push({level:'수정 검토',title,original:bad,excerpt:content.slice(Math.max(0,index-22),index+bad.length+22),tip:tip||('‘'+bad+'’ → ‘'+good+'’'),offset:index-Math.max(0,index-22)});
- };
- // Only interior horizontal spaces between visible text, never indentation or column tabs.
- for(const m of content.matchAll(/(?<=\S)[ \u00a0\u3000]{2,}(?=\S)/gu)){
-  const start=Math.max(0,m.index-22);
-  found.push({level:'수정 검토',title:'연속 공백 확인',original:m[0],excerpt:content.slice(start,m.index+m[0].length+22),offset:m.index-start,tip:'표시한 위치에 공백이 '+m[0].length+'개 연속으로 있습니다. 한 칸으로 줄이세요.'});
+ const result=[],seen=new Set();
+ function report(index,original,correct,title='맞춤법 확인',context=''){
+  if(original===correct)return;
+  const key=title+'|'+original+'|'+correct;
+  if(seen.has(key))return;
+  seen.add(key);
+  const excerpt=content.slice(Math.max(0,index-18),index+original.length+20).trim();
+  result.push({level:context?'확인 필요':'수정 검토',title,excerpt,original,
+   tip:context||('‘'+original+'’ → ‘'+correct+'’')});
  }
- const rules=[
-  [/어떻해야/gu,'어떻게 해야'],[/어떻하면/gu,'어떻게 하면'],[/되었슴/gu,'되었음'],[/하였슴/gu,'하였음'],[/있슴/gu,'있음'],[/없슴/gu,'없음'],
-  [/됀(?=다|다고|다는|다면|다고는)/gu,'된'],[/됄(?=까|지|수|\s|[.!?,])/gu,'될'],[/돼었/gu,'되었'],
-  [/깨끗히/gu,'깨끗이'],[/가까히/gu,'가까이'],[/빈틈업/gu,'빈틈없'],[/빠짐업/gu,'빠짐없'],[/뚜렷히/gu,'뚜렷이'],
-  [/할려고/gu,'하려고'],[/하므로써/gu,'함으로써'],[/함으로서(?=\s*(?:기여|도움|향상|해결|성장))/gu,'함으로써'],
-  [/(할|될|볼|읽을|풀|쓸|찾을|만들|배울|도울|나눌|말할|이해할|설명할|표현할) *수 *(가|도) *(있|없)(음|었|는|게|다|어|고|도록|기|으며|습니다)/gu,(_,v,p,e,f)=>v+' 수'+p+' '+e+f],
-  [/(참여|수행|설명|표현|발표|탐구|관찰)하는데(?=\s*(?:필요|도움|어려움|걸리는|걸린))/gu,(_,v)=>v+'하는 데'],
-  [/(참여|연습|노력|활동)한지(?=\s*(?:며칠|오래|얼마|한\s*달|두\s*달|\d+\s*(?:일|개월|년)))/gu,(_,v)=>v+'한 지'],
-
- ];
- for(const [pattern,replacement] of rules){
-
-  for(const m of content.matchAll(pattern)){
-   const good=typeof replacement==='function'?replacement(...m):replacement;
-   if(m[0]!==good)add(m.index,m[0],good,good.includes(' ')?'띄어쓰기 확인':'맞춤법 확인');
-  }
+ for(const m of content.matchAll(/(?<=\S) {2,}(?=\S)/gu))report(m.index,m[0],' ','연속 공백 확인','단어 사이의 연속된 공백을 한 칸으로 줄이세요.');
+ for(const [bad,good] of spellingPairs){
+  const index=content.indexOf(bad);
+  if(index>=0)report(index,bad,good);
  }
- return found;
+ for(const [rule,replace] of spacingChecks){
+  for(const match of content.matchAll(rule))report(match.index,match[0],replace(...match),'띄어쓰기 확인');
+ }
+ for(const match of content.matchAll(/(?<![가-힣])금새(?![가-힣])/gu))
+  report(match.index,match[0],'금세','문맥에 따른 맞춤법 확인','시간이 짧다는 뜻이면 ‘금세’로 씁니다. 물건의 값이나 시세를 뜻하면 ‘금새’가 맞습니다.');
+ return result;
 }
-
-function checkKoreanBase(content){
- const hits=[];function record(index,bad,good,level='수정 검토',tip=''){
- const start=Math.max(0,index-20);hits.push({level,title:'맞춤법·띄어쓰기 확인',original:bad,excerpt:content.slice(start,index+bad.length+20),offset:index-start,tip:tip||('‘'+bad+'’ → ‘'+good+'’')});}
- for(const [bad,good] of [['됬','됐'],['몇일','며칠'],['역활','역할'],['어의없','어이없'],['왠만','웬만'],['설겆이','설거지'],['오랫만','오랜만'],['뵈요','봬요'],['되요','돼요'],['할께','할게'],['갈께','갈게'],['할려는','하려는'],['깨닳','깨달'],['어떻해','어떡해'],['일일히','일일이'],['곰곰히','곰곰이'],['꼼꼼이','꼼꼼히'],['꾸준희','꾸준히'],['서슴치','서슴지'],['치뤘','치렀'],['맞추법','맞춤법'],['희안','희한']]){const i=content.indexOf(bad);if(i>=0)record(i,bad,good);}
- for(const [pattern,fix] of [[/([가-힣]*(?:할|될|볼|낼|줄|읽을|먹을|배울|만들|쓸|알|찾을|풀|도울|나눌)) *수 *(있|없)/gu,(m,v,e)=>v+' 수 '+e],[/(하는|되는|있는|없는|한|된|인)것(?=을|이|은|도|에|과|으로|처럼|만|임)/gu,(m,v)=>v+' 것'],[/(배운|익힌|정한|약속한|계획한)대로/gu,(m,v)=>v+' 대로'],[/(활동|수업|발표|연습|회의|실험|토의|놀이)중에/gu,(m,v)=>v+' 중에'],[/(참여|협력|발표|표현|연습|도전|노력)할(때|뿐)/gu,(m,v,e)=>v+'할 '+e]]){for(const m of content.matchAll(pattern)){const good=fix(...m);if(m[0]!==good)record(m.index,m[0],good);}}
- const coin=content.match(/(?<![가-힣])금새(?![가-힣])/u);if(coin)record(coin.index,'금새','금세','확인 필요','짧은 시간을 뜻하면 금세로 씁니다. 값이나 시세를 뜻하면 금새가 맞습니다.');
- return hits;
+function reviewFlow(text,report){
+ // Keep dates and decimals intact. A visual line wrap alone does not end a sentence.
+ const sentences=text.replace(/([.!?。])(?!(?<=\d\.)\d)/gu,'$1\u0000')
+  .split('\u0000').map(part=>part.trim()).filter(Boolean);
+ const connector=/^(그리고|또한|그러나|하지만|반면에|따라서|그러므로|그래서|그 결과)(?=[\s,])/;
+ const topics=[/분수|방정식|도형|연산|곱셈|나눗셈/,/합창|가창|악보|연주|리듬/,/수채화|색채|채색|판화/,/달리기|줄넘기|축구|배드민턴/,/독서|독후감|줄거리|등장인물/];
+ let previous='';
+ for(const current of sentences){
+  const pair=previous?previous+' '+current:current;
+  const link=current.match(connector)?.[1];
+  const before=previous.match(connector)?.[1];
+  if(previous&&current.replace(/[\s.!?。]/g,'')===previous.replace(/[\s.!?。]/g,'')){
+   report('같은 문장의 연속 반복',pair,'같은 관찰 내용이 연이어 나옵니다. 중복 입력인지 확인하세요.');
+  }else if(/^(?:따라서|그러므로|그러나|반면에|그 결과|이를 통해|이러한 경험을 통해)(?=[\s,])/.test(current)&&!previous){
+   report('앞 내용을 가리키는 표현 확인',current,'항목의 첫 문장이 앞의 활동이나 판단을 가리킵니다. 무엇을 근거로 한 말인지 이 항목 안에서 알 수 있는지 확인하세요.');
+  }else if(link&&link===before){
+   report('연결 표현의 연속 반복',pair,'두 문장 모두 ‘'+link+'’로 시작합니다. 같은 연결 표현이 두 번 필요한지 읽어 보세요.');
+  }else if(previous&&/^(따라서|그러므로|그래서|그 결과)$/.test(link||'')){
+   const a=topics.filter(pattern=>pattern.test(previous)),b=topics.filter(pattern=>pattern.test(current));
+   if(a.length&&b.length&&!a.some(pattern=>b.includes(pattern)))
+    report('원인과 결과의 연결 확인',pair,'앞뒤 문장이 서로 다른 활동을 다루면서 ‘'+link+'’로 이어집니다. 앞 활동이 뒤 결과에 어떤 영향을 주었는지 두 문장만으로 전달되는지 확인하세요.');
+  }
+  if(/(?:했으나|하였으나|했지만|하였지만|하는 반면|했기 때문에|하였기 때문에)[.!?。]$/.test(current))
+   report('뒤 설명이 필요한 문장',current,'대조나 이유를 나타내는 말에서 문장이 끝났습니다. 이어질 관찰 내용이 빠졌거나 온점 위치가 달라졌는지 확인하세요.');
+  previous=current;
+ }
+}
+function checkServiceFormat(text,report){
+ const label=/^\((?:자율·자치활동|동아리활동|진로활동)\)/;
+ const duration=/\([0-9]+시간\)$/;
+ // A page wrap may occur inside a single entry. Recognize new labels and completed entries.
+ const entries=text.trim().split(/(?=\((?:자율[·ㆍ]?\s*자치|동아리|진로)\s*활동\))|(?<=시간\))\s*(?=[가-힣(\d])|\n+(?=\s*\([^\n()]{1,20}활동\))/u);
+ for(const part of entries){
+  const entry=part.trim();if(!entry)continue;
+  const missing=[];
+  if(!label.test(entry))missing.push('첫머리에 (자율·자치활동), (동아리활동), (진로활동) 중 하나를 입력하세요.');
+  if(!duration.test(entry))missing.push('끝에 실제 봉사 시간을 (2시간)처럼 괄호 안에 입력하세요.');
+  if(missing.length)report(entry,missing.join(' '));
+ }
 }
 function inspect(text,grade,enabled,days=190,repeat=10){
  const out=[];let who='학급 원문',area='공통',narrative=false;const records=[];let rec={name:who,fields:{}};records.push(rec);
- const add=(severity,title,line,suggestion,basis='학교 자체 점검',at=0,a=area,w=who)=>out.push({severity,title,line,suggestion,basis,at,area:a,student:w});
- const titles=['바른 생활, 슬기로운 생활, 즐거운 생활','창의적 체험활동','교과학습발달상황',...subjects(6),'바른 생활','슬기로운 생활','즐거운 생활','자율·자치활동','자율자치활동','자율활동','동아리활동','진로활동','봉사활동 실적','봉사활동실적','행동특성 및 종합의견','행동특성및종합의견','출결상황','출결 상황'];
- const original=omitPrintMetadata(text).replace(/바른\s*생활\s*[,，]\s*슬기로운\s*생활\s*[,，]\s*즐거운\s*생활/g,'바른 생활, 슬기로운 생활, 즐거운 생활').split(/\r?\n/);const lines=[];let table=null,lastName='';
+ const add=(severity,title,line,suggestion,basis='학교 자체 점검',at=0,a=area,w=who,matched="")=>out.push({severity,title,line,suggestion,basis,at,area:a,student:w,matched});
+ const integrated='바른 생활, 슬기로운 생활, 즐거운 생활';
+ const titles=[integrated,'창의적 체험활동','교과학습발달상황',...subjects(6),'바른 생활','슬기로운 생활','즐거운 생활','자율·자치활동','자율자치활동','자율활동','동아리활동','진로활동','봉사활동 실적','봉사활동실적','행동특성 및 종합의견','행동특성및종합의견','출결상황','출결 상황'];
+ const original=omitPrintMetadata(text).replace(/(^|\n)([ \t]*)(?:교과학습발달상황\s*[:：]\s*)?바른\s*생활\s*[,，]\s*슬기로운\s*생활\s*[,，]\s*즐거운\s*생활(?=[ \t]*[:：]|[ \t]*(?:\r?\n|$))/g,(_,start,indent)=>start+indent+integrated).split(/\r?\n/);const lines=[];let table=null,lastName='';
  const canonical=s=>titles.find(t=>norm(t)===norm(s));
+ // Repeated print headings can appear between fragments of one table cell.
+ function printHeading(row){
+  const compact=row.replace(/[\s|/·ㆍ:：()（）-]/g,'');
+  if(!compact)return true;
+  if(/^(?:(?:\d{4}학년도?)?(?:학교생활기록부)?종합일람표|(?:\d{4}학년도?)?\d학년\d+반(?:종합일람표)?|[가-힣]{1,30}초등학교|\d{1,3}(?:쪽|페이지)|\d학년|\d+반)$/.test(compact))return true;
+  if(/^\s*\d+\s*\/\s*\d+\s*$/.test(row))return true;
+  return /^(?:번호|항목|성명|교과학습발달상황|창의적체험활동|행동특성및종합의견|출결상황|수업일수|결석일수|지각|조퇴|결과|특기사항|비고|봉사활동실적|자율자치동아리진로활동)+$/.test(compact);
+ }
  original.forEach((raw,i)=>{const cells=raw.split('\t').map(v=>v.trim());
   const nameIndex=cells.findIndex(v=>/^(성명|학생명|이름|학생)$/.test(norm(v)));
   const fields=cells.map(canonical);if(cells.length>1&&nameIndex>=0&&fields.some(Boolean)){table={nameIndex,fields};return;}
-  if(/^(?:[가-힣]+초등학교|(?:학교생활기록부)?종합일람표|(?:\d{4}학년도)?\d학년\d+반|\d+\/\d+|(?:번호|항목|성명|교과학습발달상황|창의적체험활동|행동특성및종합의견|출결상황|특기사항|비고)+)$/.test(raw.replace(/\s/g,'')))return;
+  if(printHeading(raw))return;
   if(table&&cells.length>1){const name=cells[table.nameIndex]||lastName;if(name){if(name!==lastName){lines.push({raw:'학생: '+name,i});lastName=name;}let found=false;table.fields.forEach((f,j)=>{if(f){lines.push({raw:f+': '+(cells[j]||''),i});found=true;}});if(found)return;}}
   if(raw.trim()&&!raw.includes('\t'))table=null;lines.push({raw,i});
  });let field='';
@@ -173,10 +238,14 @@ function inspect(text,grade,enabled,days=190,repeat=10){
  const sep=line.search(/[:：\t]/);const heading=sep>=0?line.slice(0,sep).trim():line;
  const found=titles.find(t=>norm(t)===norm(heading));let content=line;
  if(found){area=found;field=norm(found);content=sep>=0?line.slice(sep+1).trim():'';narrative=!/봉사|출결/.test(found);if(!rec.fields[field])rec.fields[field]={text:'',at:i+1};}
+ if(!field)return;
+ if(content)rec.fields[field].lastAt=i+1;
  if(field){rec.fields[field].text+=(rec.fields[field].text?'\n':'')+content;}
- if(!field||!content)return;
+ if(!content)return;
  if(enabled.includes('format')){
- for(const issue of checkKorean(content)){add(issue.level,issue.title,issue.excerpt,issue.tip,'표기 자체 점검',i+1);Object.assign(out[out.length-1],{matched:issue.original,offset:issue.offset});}
+ for(const issue of checkKorean(content)){
+  add(issue.level,issue.title,issue.excerpt,issue.tip,'맞춤법·띄어쓰기 자체 점검',i+1,area,who,issue.original);
+ }
  if(narrative){
  const withoutUnits=content.replace(/\b(?:\d+(?:\.\d+)?\s*)?(?:kg|km|cm|mm|mL|ml|mg|g|m|L|℃|%|kcal)\b/g,'');
  if(/[a-zA-Z]/.test(withoutUnits))add('확인 필요','서술형 항목의 영문 확인',line,'한글로 표현할 수 있는지 확인하세요. 단위, 부득이한 고유명사 등은 문맥에 따라 판단하세요.','서술형 표기 유의',i+1);
@@ -187,33 +256,59 @@ function inspect(text,grade,enabled,days=190,repeat=10){
  if(narrative&&enabled.includes('activity')&&/(대회|수상|입상|금상|은상|동상|최우수상|장려상|[1-3]등)/.test(content))add('확인 필요','대회·성적·수상 관련 표현',line,'대회 참여 사실·성적·수상 실적의 기재 여부를 확인하세요. 행사 명칭만 바꿔 기재하지 말고 실제 활동의 성격과 공식 기준을 대조하세요.','기재요령 · 기재 유의사항',i+1);
  });
  records.forEach(r=>{who=r.name;const get=a=>r.fields[norm(a)]?.text?.trim()||'';const at=a=>r.fields[norm(a)]?.at||0;
- for(const [key,data] of Object.entries(r.fields)){if(/출결|봉사/.test(key))continue;const t=data.text.trim(),label=titles.find(k=>norm(k)===key)||key;
  if(enabled.includes('format')){
- for(const m of t.matchAll(/[,，]/g)){const after=t.slice(m.index+1);if(after.trim()&&!( /(?:함|음|됨|임)$/.test(t.slice(0,m.index))&&/^\s*(?:또한|하지만|따라서|그러나|한편)\s/.test(after)))continue;
- const start=Math.max(0,m.index-45);add(after.trim()?'확인 필요':'수정 검토','문장 끝 반점 확인',t.slice(start,m.index+39),'표시된 반점에서 서술이 끝나면 온점으로 바꾸세요.','표 안 서술의 끝',data.at,label,r.name);Object.assign(out[out.length-1],{offset:m.index-start,matched:m[0]});}
- const m=t.match(/[가-힣]*(?:함|음|됨|봄|임|냄|줌|씀|름|짐|섬|춤|앎|다)$/);if(m){const start=Math.max(0,t.length-100);add('수정 검토','문장 끝 온점 확인',t.slice(start),'마지막 서술 뒤에 온점(.)을 입력하세요.','표 안 서술의 끝',data.at,label,r.name);Object.assign(out[out.length-1],{offset:m.index-start,matched:m[0]});}}
- if(enabled.includes('flow')){let prev='';for(const sentence of t.split(/(?<=[.!?。])\s+/)){const link=x=>x.match(/^(그리고|그러나|또한|따라서|그 결과|그래서|하지만)(?:\s|,)/)?.[1];let title='';
- if(sentence===prev)title='같은 문장의 연속 반복';else if(link(prev)&&link(prev)===link(sentence))title='연결 표현의 연속 반복';else if(!prev&&/^(?:따라서|그러나|그 결과|이를 통해)\s/.test(sentence))title='앞 내용을 가리키는 표현 확인';else if(/(?:했으나|하였으나|했지만|하는 반면|했기 때문에)[.]$/.test(sentence))title='뒤 설명이 필요한 문장';else if(/^(따라서|그래서|그 결과)/.test(sentence)){const topics=[/분수|도형|곱셈|나눗셈/,/합창|연주|리듬/,/채색|수채화/,/달리기|축구/,/독서|줄거리/];if(topics.some(p=>p.test(prev))&&topics.some(p=>p.test(sentence))&&!topics.some(p=>p.test(prev)&&p.test(sentence)))title='원인과 결과의 연결 확인';}
- if(title)add('교사 확인',title,[prev,sentence].filter(Boolean).join(' '),'앞뒤 문장의 관계를 확인하세요.','문맥·문장 흐름',data.at,label,r.name);prev=sentence;}}}
- if(enabled.includes('subject')){(grade===0?['국어','수학']:subjects(grade)).forEach(s=>{if(grade<=2&&['바른 생활','슬기로운 생활','즐거운 생활'].includes(s)&&get('바른 생활, 슬기로운 생활, 즐거운 생활')){if(s!=='바른 생활')return;s='바른 생활, 슬기로운 생활, 즐거운 생활';}const t=get(s);if(!t)add('확인 필요',`${s} 내용 확인`, '',`해당 학생의 ${s} 내용이 추출되지 않았습니다. 실제 누락인지 표 추출·영역 구분의 문제인지 원본을 확인하세요.`,'학년별 교과 자체 기준',at(s),s);else if(!/성장|발전|향상|변화|이전|점차|스스로|구체|비교|근거|설명|해결|협력|탐구|표현/.test(t))add('교사 확인','성장 과정과 구체적인 활동 확인',t,'단순 학습 목표를 나열한 것은 아닌지 살펴보고, 실제 관찰된 수행 과정과 변화·성장을 반영하세요.','서술 충실도 자체 기준',at(s),s);});}
+  for(const [key,data] of Object.entries(r.fields)){
+   if(/봉사|출결/.test(key))continue;
+   const body=data.text.trimEnd();
+   // The cell boundary, not the physical line or printed page, ends the observation.
+   // Only inspect assembled narrative cells. Commas at a line or page break
+   // can be ordinary punctuation within a sentence.
+   const commaLabel=titles.find(title=>norm(title)===key)||key;
+   for(const match of body.matchAll(/[,，]/gu)){
+    const after=body.slice(match.index+1);
+    const before=body.slice(0,match.index).trimEnd();
+    if(!before)continue;
+    const terminal=!after.trim();
+    const nextSentence=/(?:함|였음|했음|보임|있음|없음|했습니다|하였다|했다)$/.test(before)
+      && /^\s*(?:또한|그러나|한편|이후|다음으로|그 결과|반면에)\s+[가-힣]/u.test(after);
+    if(!terminal&&!nextSentence)continue;
+    const left=body.slice(Math.max(0,match.index-45),match.index);
+    const excerpt=left+match[0]+after.slice(0,38);
+    add(terminal?'수정 검토':'확인 필요','문장 끝 반점 확인',excerpt,
+      terminal?'서술 끝에 남은 반점('+match[0]+')을 온점(.)으로 바꾸세요.':'뒤에 새로운 서술이 이어집니다. 앞 문장이 여기서 끝난다면 표시된 반점을 온점(.)으로 바꾸세요.',
+      '표 안 서술의 문장부호',terminal?(data.lastAt||data.at):0,commaLabel,r.name);
+    out[out.length-1].commaAt=left.length;
+   }
+   const ending=body.match(/[가-힣]*(?:함|음|됨|봄|임|냄|줌|씀|름|짐|섬|춤|앎|다)$/u);
+   if(!ending)continue;
+   const tail=body.slice(-100);
+   const excerpt=(body.length>100?'…':'')+tail;
+   const label=titles.find(title=>norm(title)===key)||key;
+   add('수정 검토','문장 끝 온점 확인',excerpt,'마지막 서술 ‘'+ending[0]+'’ 바로 뒤에 온점(.)을 입력하세요.','표 안 서술의 끝',data.lastAt||data.at,label,r.name);
+  }
+ }
+ if(enabled.includes('flow')){
+  for(const [field,data] of Object.entries(r.fields)){
+   if(/봉사|출결/.test(field))continue;
+   const label=titles.find(title=>norm(title)===field)||field;
+   reviewFlow(data.text,(title,excerpt,tip)=>add('교사 확인',title,excerpt,tip,'문맥·문장 흐름 자체 점검',0,label,r.name));
+  }
+ }
+ if(enabled.includes('subject')){(grade===0?['국어','수학']:subjects(grade)).forEach(s=>{if(grade<=2&&['바른 생활','슬기로운 생활','즐거운 생활'].includes(s)&&get(integrated)){if(s!=='바른 생활')return;s=integrated;}const t=get(s);if(!t)add('확인 필요',`${s} 내용 확인`, '',`해당 학생의 ${s} 내용이 추출되지 않았습니다. 실제 누락인지 표 추출·영역 구분의 문제인지 원본을 확인하세요.`,'학년별 교과 자체 기준',at(s),s);else if(!/성장|발전|향상|변화|이전|점차|스스로|구체|비교|근거|설명|해결|협력|탐구|표현/.test(t))add('교사 확인','성장 과정과 구체적인 활동 확인',t,'단순 학습 목표를 나열한 것은 아닌지 살펴보고, 실제 관찰된 수행 과정과 변화·성장을 반영하세요.','서술 충실도 자체 기준',at(s),s);});}
  if(enabled.includes('activity')){
  const combined=get('창의적 체험활동');const activityResult=activityReview.analyze(combined);
  ['자율·자치활동','동아리활동','진로활동'].forEach(s=>{
   const separate=get(s)||(s==='자율·자치활동'?get('자율자치활동')||get('자율활동'):'');const t=separate||activityResult.passages[s]||combined;
   const present=separate?activityReview.meaningful(separate):activityResult.present[s];
-  const uncertainAutonomy=s==='자율·자치활동'&&!present&&!separate&&activityReview.meaningful(activityResult.passages[s]||'');
-  const unknownLayout=s==='자율·자치활동'&&!present&&!separate&&!Object.keys(r.fields).length;
-  if(uncertainAutonomy||unknownLayout)add('교사 확인','자율·자치활동 구간 확인',activityResult.passages[s]||'',
-    uncertainAutonomy?'표에 활동 서술이 있습니다. 표시된 문장이 자율·자치활동에 해당하는지 원본에서 확인하세요.':'학생별 창체 칸의 경계를 읽지 못했습니다. 추출 원문을 확인하세요.',
-    '창체 구간 판독',at('창의적 체험활동'),s);
+  if(!present&&s==='자율·자치활동'&&!separate&&(activityReview.meaningful(activityResult.passages[s])||!Object.keys(r.fields).length))add('교사 확인','자율·자치활동 구간 확인',activityResult.passages[s],'원본에서 해당 활동의 서술 구간을 확인하세요.','창체 구간 판독',at('창의적 체험활동'),s);
   else if(!present)add('수정 검토',s+' 내용 누락',t,'자율자치→동아리→진로 순서와 (○○부) 표기, 활동 관련 표현을 살펴본 결과, '+s+'에 해당하는 활동 서술이 없어 누락으로 판정했습니다. 실제 실시한 활동과 학생의 역할을 바탕으로 해당 내용을 보완하세요.','학교 자체 기준 · 창체 영역별 내용',at(combined?'창의적 체험활동':s),s);
   else if(s==='진로활동'&&!/역할|수행|참여|인터뷰|발표|탐색|체험|조사|계획|실천|탐구/.test(t))add('교사 확인','진로활동의 실제 활동·역할 확인',t,'학생이 실제 수행한 활동과 역할을 중심으로 기록되었는지 확인하세요.','기재요령 · 진로활동',at(combined?'창의적 체험활동':s),s);
   if(s==='동아리활동'&&present&&/[A-Za-z]+(?:부|클럽)|(?:동아리명|클럽명)\s*[:：]?\s*[A-Za-z]/.test(t))add('확인 필요','동아리·스포츠클럽 명칭 확인',t,'명칭은 한글 입력을 우선하며 부득이한 영문·한자 표기인지 확인하세요.','기재요령 · 동아리활동',at(combined?'창의적 체험활동':s),s);
  });
  }
- if(enabled.includes('service')){const t=get('봉사활동 실적');if(!t)add('확인 필요','봉사활동 실적 확인','','원본에서 실적 유무와 실제 실시 여부를 대조하세요. 실적이 없는 학생에게 활동을 만들어 입력하지 않습니다.','봉사활동 자체 점검',0,'봉사활동 실적');else if(!/\d{4}[.\-/]|시간|장소|기관/.test(t))add('교사 확인','봉사활동 세부 실적 확인',t,'일자·기간, 장소 또는 주관기관, 내용, 시간·누계시간을 원본과 대조하세요.','기재요령 · 봉사활동 실적',at('봉사활동 실적'),'봉사활동 실적');}
+ if(enabled.includes('service')){const t=get('봉사활동 실적');if(!t)add('확인 필요','봉사활동 실적 확인','','원본에서 실적 유무와 실제 실시 여부를 대조하세요. 실적이 없는 학생에게 활동을 만들어 입력하지 않습니다.','봉사활동 자체 점검',0,'봉사활동 실적');else {checkServiceFormat(t,(entry,tip)=>add('수정 검토','봉사활동 실적 입력 형식',entry,tip,'학교 자체 입력 양식',at('봉사활동 실적'),'봉사활동 실적'));if(!/\d{4}[.\-/]|시간|장소|기관/.test(t))add('교사 확인','봉사활동 세부 실적 확인',t,'일자·기간, 장소 또는 주관기관, 내용, 시간·누계시간을 원본과 대조하세요.','기재요령 · 봉사활동 실적',at('봉사활동 실적'),'봉사활동 실적');}}
  if(enabled.includes('behavior')){const s='행동특성 및 종합의견',t=get(s);if(!t)add('확인 필요','행동특성 및 종합의견 확인','','해당 영역이 원본에 입력되어 있는지 확인하세요.','종합의견 자체 기준',0,s);else{if(/부족|소극|산만|어려움|미흡|못하|않음|갈등/.test(t)&&!/노력|개선|점차|향상|가능|변화|발전|성장/.test(t))add('확인 필요','어려움에 대한 변화 가능성 확인',t,'부정적인 특성과 함께 관찰한 개선 노력·변화 가능성이 나타나는지 확인하세요. 사실에 근거해 보완하세요.','기재요령 · 행동특성 및 종합의견',at(s),s);const missing=[];const hasSubject=subjectTrait(t);if(!/학습|수업|과제|탐구|공부/.test(t)&&!hasSubject)missing.push('학습');if(!/배려|존중|협력|책임|인성|친구|정직|봉사/.test(t))missing.push('인성');if(missing.length)add('교사 확인','학습·인성 서술 확인',t,missing.join('·')+' 관련 내용을 확인하세요. 학생의 구체적인 특성과 변화가 드러나는지 살펴보세요.','학교 자체 기준 · 행동특성',at(s),s);if(!hasSubject)add('교사 확인','학생 특성이 드러나는 과목 서술 확인',t,'학생의 특성이 드러나는 과목이나 관련 활동이 한 가지 이상 서술되었는지 확인하세요. 체육·미술·음악 모두를 포함할 필요는 없습니다.','학교 자체 기준 · 과목 한 가지 이상',at(s),s);}}
- if(enabled.includes('attendance')){const s='출결상황',t=get(s);if(!t)add('확인 필요','출결상황 원본 확인','','출결 표가 인식되지 않았습니다. 수업일수와 결석·지각·조퇴·결과, 특기사항을 직접 확인하세요.','출결 확인',0,s);else{const nums=['결석','지각','조퇴','결과'].map(k=>{const m=t.match(new RegExp(k+'(?:일수)?\\s*[:：]?\\s*(\\d+)'));return m?+m[1]:null;});if(nums.every(n=>n===0)&&!t.includes('개근'))add('수정 검토','개근 입력 확인',t,'해당 학년 동안 결석·지각·조퇴·결과가 모두 0이면 출결상황 ‘특기사항’의 개근 입력을 확인하세요.','기재요령 · 출결상황',at(s),s);if(nums.some(n=>n===null))add('교사 확인','출결 수치 확인',t,'출결 세부 수치를 모두 해석하지 못했습니다. 질병·미인정·기타 구분을 포함해 원본과 대조하세요.','출결 원본 확인',at(s),s);if(nums.slice(1).some(n=>n>=repeat))add('교사 확인','반복 지각·조퇴·결과 사유 확인',t,`설정한 ${repeat}회 이상 항목이 있습니다. 동일 사유 반복 여부와 학교장이 정한 기재 기준을 대조하세요. 전국 공통 의무 기준은 아닙니다.`,'학교 자체 출결 기준',at(s),s);const d=t.match(/수업일수\s*[:：]?\s*(\d+)/);if(d&&+d[1]!==+days)add('교사 확인','수업일수 대조',t,`설정한 ${days}일과 다릅니다. 전입·위탁 등 학생별 사정을 확인하고 실제 수업일수를 대조하세요.`,'학교 자체 비교값',at(s),s);}}
+ if(enabled.includes('attendance')){const s='출결상황',t=get(s);if(!t)add('확인 필요','출결상황 원본 확인','','출결 표가 인식되지 않았습니다. 수업일수와 결석·지각·조퇴·결과, 특기사항을 직접 확인하세요.','출결 확인',0,s);else{const nums=['결석','지각','조퇴','결과'].map(k=>{const m=t.match(new RegExp(k+'(?:일수)?\\s*[:：]?\\s*(\\d+)'));return m?+m[1]:null;});if(nums.every(n=>n===0)&&!t.includes('개근'))add('수정 검토','개근 입력 확인',t,'해당 학년 동안 결석·지각·조퇴·결과가 모두 0이면 출결상황 ‘특기사항’의 개근 입력을 확인하세요.','기재요령 · 출결상황',at(s),s);if(nums.some(n=>n===null))add('교사 확인','출결 수치 확인',t,'출결 세부 수치를 모두 해석하지 못했습니다. 질병·미인정·기타 구분을 포함해 원본과 대조하세요.','출결 원본 확인',at(s),s);if(nums.slice(1).some(n=>n>=repeat))add('교사 확인','반복 지각·조퇴·결과 사유 확인',t,`기본 기준 ${repeat}회 이상 항목이 있습니다. 동일 사유 반복 여부와 학교장이 정한 기재 기준을 대조하세요. 전국 공통 의무 기준은 아닙니다.`,'학교 자체 출결 기준',at(s),s);const d=t.match(/수업일수\s*[:：]?\s*(\d+)/);if(d&&+d[1]!==+days)add('교사 확인','수업일수 대조',t,`참고값 ${days}일과 다릅니다. 전입·위탁 등 학생별 사정을 확인하고 실제 수업일수를 대조하세요.`,'학교 자체 비교값',at(s),s);}}
  });return {findings:out,students:records.length,structured:Object.keys(records[0].fields).length>0};
 }
 root.RecordEngine={subjects,inspect,omitPrintMetadata,activityEvidence,subjectTrait};if(typeof module!=='undefined')module.exports=root.RecordEngine;
@@ -321,23 +416,26 @@ function fromRows(rows){let layout=null,current=null;const records=[];let pendin
   }
   if(!layout)continue;
   if(pending>0){for(const [key,label] of Object.entries({service:'봉사활동실적',days:'수업일수',absence:'결석일수',late:'지각',early:'조퇴',period:'결과',special:'특기사항'})){const i=n.indexOf(label);if(i>=0&&r.length>13)layout[key]=i;}pending--;}
-  if(r.length<layout.min&&!(current&&!at(r,layout.name).trim()&&!at(r,layout.number).trim()&&['subject','activity','behavior','service'].some(k=>at(r,layout[k]).trim())))continue;
+  // A continuation row may omit empty trailing cells while retaining column addresses.
+  if(r.length<layout.min && !(current && !at(r,layout.name).trim() && !at(r,layout.number).trim() && ['subject','activity','behavior','service'].some(key=>at(r,layout[key]).trim())))continue;
   const number=at(r,layout.number).trim(),name=at(r,layout.name).trim();
   if(/^\d+(?:\.0)?$/.test(number)&&name&&!/성명|종합일람표/.test(name)){
    const id=String(Number(number));
    if(!current||current.number!==id||current.name!==name){current={number:id,name,fields:{},sourceRows:[],format:'종합일람표'};records.push(current);}
   }
   if(!current)continue;
+  if(number && /^\d+$/.test(number) && !name && String(Number(number))!==current.number)throw Error('새 학생 번호 옆의 이름을 읽지 못했습니다. XLSX 원본 또는 학생별 원문을 확인해 주세요.');
+  if(name && name!==current.name)continue;
   const incoming={};for(const key of ['subject','activity','service','behavior','days','absence','late','early','period','special','remark'])incoming[key]=at(r,layout[key]);
   if(Object.values(incoming).every(v=>!v.trim()))continue;
   if(n.some(v=>v==='교과학습발달상황'||v==='행동특성및종합의견'||v==='수업일수'))continue;
   current.sourceRows.push(ri+1);
-  for(const [key,text] of Object.entries(incoming)){if(!text.trim())continue;if(['자율자치동아리진로활동','봉사활동실적'].includes(norm(text)))continue;if(['days','absence','late','early','period'].includes(key)){if(/^\d+(?:\.0)?$/.test(text.trim()))current.fields[key]=String(Number(text));}else current.fields[key]=(current.fields[key]||'')+text;}
+  for(const [key,text] of Object.entries(incoming)){if(!text.trim())continue;if(['자율자치동아리진로활동','봉사활동실적'].includes(norm(text)))continue;if(['days','absence','late','early','period'].includes(key)){if(/^\d+(?:\.0)?$/.test(text.trim()))current.fields[key]=String(Number(text));}else current.fields[key]=(current.fields[key]||'')+(key==='service'&&current.fields[key]?'\n':'')+text;}
  }
  return records;
 }
-function toText(records){const out=[];for(const r of records){out.push('학생: '+r.number+'번 '+r.name);const field=r.fields.subject||'';const re=new RegExp('('+"바른\\s*생활\\s*[,，]\\s*슬기로운\\s*생활\\s*[,，]\\s*즐거운\\s*생활"+'|'+subjects.map(s=>s.replace(/ /g,'\\s*')).join('|')+')\\s*[:：]','g');const hits=[...field.matchAll(re)];if(hits.length){for(let i=0;i<hits.length;i++){const h=hits[i],next=hits[i+1]?.index??field.length;const label=subjects.find(s=>norm(s)===norm(h[1]))||h[1];out.push(label+': '+field.slice(h.index+h[0].length,next).replace(/[ \t]*[\r\n]+[ \t]*/g,' ').trim());}}else if(field.trim())out.push('교과학습발달상황: '+field.replace(/[ \t]*[\r\n]+[ \t]*/g,' ').trim());
- for(const [key,label] of [['activity','창의적 체험활동'],['service','봉사활동 실적'],['behavior','행동특성 및 종합의견']])if(r.fields[key]?.trim())out.push(label+': '+r.fields[key].replace(/[ \t]*[\r\n]+[ \t]*/g,' ').trim());
+function toText(records){const out=[];for(const r of records){out.push('학생: '+r.number+'번 '+r.name);const field=r.fields.subject||'';const re=new RegExp('('+'바른\\s*생활\\s*[,，]\\s*슬기로운\\s*생활\\s*[,，]\\s*즐거운\\s*생활'+'|'+subjects.map(s=>s.replace(/ /g,'\\s*')).join('|')+')\\s*[:：]','g');const hits=[...field.matchAll(re)];if(hits.length){for(let i=0;i<hits.length;i++){const h=hits[i],next=hits[i+1]?.index??field.length;const label=subjects.find(s=>norm(s)===norm(h[1]))||h[1].replace(/\s*[,，]\s*/g,', ').replace(/\s+/g,' ');out.push(label+': '+field.slice(h.index+h[0].length,next).replace(/\r?\n+/g,' ').trim());}}else if(field.trim())out.push('교과학습발달상황: '+field.replace(/\r?\n+/g,' ').trim());
+ for(const [key,label] of [['activity','창의적 체험활동'],['service','봉사활동 실적'],['behavior','행동특성 및 종합의견']])if(r.fields[key]?.trim())out.push(label+': '+(key==='service'?r.fields[key]:r.fields[key].replace(/\r?\n+/g,' ')).trim());
  const a=r.fields;if(['days','absence','late','early','period','special'].some(k=>a[k]))out.push('출결상황: '+[['days','수업일수'],['absence','결석'],['late','지각'],['early','조퇴'],['period','결과']].filter(([k])=>a[k]!==undefined).map(([k,l])=>l+' '+a[k]).join(' ')+' 특기사항: '+(a.special||'')+(a.remark?' 비고: '+a.remark:''));
  out.push('');}return out.join('\n');}
 function xmlRows(doc){const all=Array.from(doc.getElementsByTagName('*')),tag=n=>(n.localName||'').toLowerCase(),children=n=>Array.from(n.childNodes||[]).filter(c=>c.nodeType===1);const tables=all.filter(n=>['table','tbl'].includes(tag(n)));const rows=[];
@@ -393,23 +491,28 @@ root.NeisPdf={pageRows,readPage};if(typeof module!=='undefined')module.exports=r
 <script>const $=s=>document.querySelector(s);let findings=[],filter='all',fileLabel='직접 입력',isSample=false,reading=false,sessionEpoch=0,activePdfTask=null;const reportUrls=new Set();
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function view(name){['review','rules','help'].forEach(v=>$('#'+v+'-view').hidden=v!==name);document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.view===name));window.scrollTo({top:0,behavior:'smooth'});}
-document.querySelectorAll('.nav').forEach(b=>b.onclick=()=>view(b.dataset.view));$('#back').onclick=()=>view('review');
-function stage(result){
- $('#attach-stage').hidden=result;$('#results').hidden=!result;window.scrollTo(0,0);
+document.querySelectorAll('.nav').forEach(b=>b.onclick=()=>view(b.dataset.view));$('#see-rules').onclick=()=>view('rules');$('#back').onclick=()=>view('review');
+function openStage(id){
+ for(const name of ['attach-stage','results']) document.getElementById(name).hidden=name!==id;
+ window.scrollTo(0,0);
+ document.querySelector('#'+id+' [tabindex="-1"]').focus({preventScroll:true});
 }
-$('#to-attach').onclick=()=>stage(false);
-$('#source').oninput=()=>{isSample=false;};
+$('#to-attach').onclick=()=>openStage('attach-stage');
+$('#source').oninput=()=>{$('#results').hidden=true;isSample=false;};
 function resolveGrade(text,label){
- const grade=label.match(/([1-6])\s*학년/)||text.slice(0,240).match(/([1-6])\s*학년\s*\d+\s*반/);
- if(grade)return [+grade[1],grade[1]+'학년'];
- if(/^(?:바른|슬기로운|즐거운)\s*생활/m.test(text))return [2,'1·2학년군'];
- if(/^실과\s*:/m.test(text))return [6,'5·6학년군'];
- if(/^(?:사회|과학|체육|도덕|음악|영어)\s*:/m.test(text))return [4,'3~6학년 공통 교과 · 실과 별도 확인'];
- return [0,'학년 미확인 · 공통 교과 점검'];
+ const heading=text.split(/^(?:학생|성명)\s*[:：]/m)[0].slice(0,350);
+ const headerGrade=heading.match(/(?:^|\s)([1-6])\s*학년\s*\d+\s*반/);
+ const fileGrade=label.match(/(?:^|[^0-9])([1-6])\s*학년/);
+ if(headerGrade||fileGrade){const n=Number((headerGrade||fileGrade)[1]);return {grade:n,label:n+'학년'};}
+ if(/^(?:바른\s*생활\s*[,，]\s*슬기로운\s*생활\s*[,，]\s*즐거운\s*생활|바른\s*생활|슬기로운\s*생활|즐거운\s*생활)\s*[:：]/m.test(text))return {grade:2,label:'1·2학년군(교과 기준)'};
+ if(/^실과\s*[:：]/m.test(text))return {grade:6,label:'5·6학년군(교과 기준)'};
+ if(/^(?:사회|도덕|과학|체육|음악|미술|영어)\s*[:：]/m.test(text))return {grade:4,label:'3~6학년 공통 교과 점검 · 5·6학년 실과는 별도 확인'};
+ return {grade:0,label:'학년 미확인 · 공통 교과만 누락 점검'};
 }
 function status(msg,error=false){$('#file-status').textContent=msg;$('#file-status').classList.toggle('error',error);}
 function reset(){
- stage(false);sessionEpoch++;reading=false;expandedGroups.student.clear();expandedGroups.title.clear();setViewMode('all');
+ $('#attach-stage').hidden=false;
+ sessionEpoch++;reading=false;expandedGroups.student.clear();expandedGroups.title.clear();setViewMode('all');
  if(activePdfTask){const task=activePdfTask;activePdfTask=null;try{Promise.resolve(task.destroy()).catch(()=>{});}catch{}}
  $('#source').value='';$('#file').value='';$('#search').value='';
  $('#results').hidden=true;$('#result-list').replaceChildren();$('#stats').replaceChildren();$('#result-info').textContent='';
@@ -486,10 +589,11 @@ async function extract(file,epoch=sessionEpoch){let ext=file.name.split('.').pop
  if(['docx','pptx','hwpx'].includes(ext)){if(!window.fflate)throw Error('문서 해석기를 불러오지 못했습니다. 네트워크를 확인해 주세요.');const files=fflate.unzipSync(new Uint8Array(buf));let keys=Object.keys(files).filter(k=>ext==='docx'?k==='word/document.xml':ext==='pptx'?/^ppt\/slides\/slide\d+\.xml$/.test(k):/^Contents\/section\d+\.xml$/.test(k));keys.sort((a,b)=>a.localeCompare(b,undefined,{numeric:true}));if(!keys.length)throw Error('문서의 본문을 찾을 수 없습니다.');return keys.map(k=>decodeXml(new TextDecoder().decode(files[k]),['p'])).join('\n');}
  if(ext==='hwp'){if(!window.HwpRead)throw Error('HWP 읽기 모듈을 불러오지 못했습니다. 페이지를 새로고침해 주세요.');return HwpRead.extract(bytes);}
  throw Error('지원하지 않는 형식입니다. 문서 파일 또는 텍스트를 첨부해 주세요.');}
-async function load(file){if(reading||!file)return;if(file.size>20*1024*1024){status('20MB 이하의 파일을 첨부해 주세요.',true);return;}reset();const epoch=sessionEpoch;reading=true;$('#analyze').disabled=true;$('#sample').disabled=true;status('문서를 읽는 중입니다…');try{const text=await extract(file,epoch);if(epoch!==sessionEpoch)return;if(text.replace(/\s/g,'').length<15)throw Error('텍스트를 충분히 읽지 못했습니다. 스캔본은 OCR로 변환하거나 원문을 붙여넣어 주세요.');$('#source').value=text;fileLabel=file.name;status(`${file.name} · ${text.length.toLocaleString()}자 추출. 학생·영역 구분을 원본과 대조해 주세요.`);$('#text-details').open=true;}catch(e){if(epoch!==sessionEpoch)return;$('#source').value='';status(/Header Signature|Unsupported file|Bad compressed|Invalid signature/i.test(e.message||'')?'파일 내용과 확장자가 일치하지 않거나 문서가 손상되었습니다. 원본 프로그램에서 HWPX·DOCX·XLSX·PPTX 또는 텍스트 PDF로 다시 저장해 주세요.':e.message==='Invalid PDF structure.'?'PDF 문서가 손상되었거나 올바른 PDF 형식이 아닙니다.':e.message||'문서를 읽지 못했습니다. 암호 또는 손상 여부를 확인하세요.',true);$('#text-details').open=true;}finally{if(epoch===sessionEpoch){reading=false;$('#analyze').disabled=false;$('#sample').disabled=false;}}}
+async function load(file){if(reading||!file)return;if(file.size>20*1024*1024){status('20MB 이하의 파일을 첨부해 주세요.',true);return;}reset();const epoch=sessionEpoch;reading=true;$('#analyze').disabled=true;$('#sample').disabled=true;status('문서를 읽는 중입니다…');try{const text=await extract(file,epoch);if(epoch!==sessionEpoch)return;if(text.replace(/\s/g,'').length<15)throw Error('텍스트를 충분히 읽지 못했습니다. 스캔본은 OCR로 변환하거나 원문을 붙여넣어 주세요.');$('#source').value=text;fileLabel=file.name;status(`${file.name} · ${text.length.toLocaleString()}자 추출. 학생·영역 구분을 원본과 대조해 주세요.`);$('#text-details').open=false;}catch(e){if(epoch!==sessionEpoch)return;$('#source').value='';status(/Header Signature|Unsupported file|Bad compressed|Invalid signature/i.test(e.message||'')?'파일 내용과 확장자가 일치하지 않거나 문서가 손상되었습니다. 원본 프로그램에서 HWPX·DOCX·XLSX·PPTX 또는 텍스트 PDF로 다시 저장해 주세요.':e.message==='Invalid PDF structure.'?'PDF 문서가 손상되었거나 올바른 PDF 형식이 아닙니다.':e.message||'문서를 읽지 못했습니다. 암호 또는 손상 여부를 확인하세요.',true);$('#text-details').open=true;}finally{if(epoch===sessionEpoch){reading=false;$('#analyze').disabled=false;$('#sample').disabled=false;}}}
 $('#file').onchange=e=>load(e.target.files[0]);$('#drop').ondragover=e=>{e.preventDefault();$('#drop').classList.add('drag');};$('#drop').ondragleave=()=>$('#drop').classList.remove('drag');$('#drop').ondrop=e=>{e.preventDefault();$('#drop').classList.remove('drag');if(e.dataTransfer.files.length>1){status('한 번에 파일 1개를 첨부해 주세요.',true);return;}load(e.dataTransfer.files[0]);};
 $('#sample').onclick=()=>{reset();isSample=true;fileLabel='체험용 가상 기록';const g=3;$('#source').value=`학생: 예시 학생\n${RecordEngine.subjects(g).map((s,i)=>`${s}: ${i===0?'자신의 생각을 말할수 있으며 역활 놀이에 참여함':i===1?'배운 내용을 이해함.':'탐구 과정에서 근거를 찾아 설명하고 친구와 협력하여 과제를 해결함.'}`).join('\n')}\n자율·자치활동: 학급회의에서 놀이 규칙을 제안하고 역할을 나누어 실천함.\n동아리활동: English부에서 발표 대회에 참여하여 금상을 수상함.\n진로활동: 직업의 종류를 이해함.\n봉사활동 실적: 2026-04-03 / (학교)예시초등학교 / 환경 정화 / 1시간 / 누계 1시간\n행동특성 및 종합의견: 수업 중 집중력이 부족하고 친구와 갈등이 있음.\n출결상황: 수업일수 190 결석 0 지각 0 조퇴 0 결과 0 특기사항: \n`;$('#text-details').open=true;status('가상 학생의 체험용 기록입니다. 실제 학생 자료가 아닙니다.');};
-$('#analyze').onclick=()=>{const text=$('#source').value.trim();if(!text){status('파일을 첨부하거나 검토할 내용을 붙여넣어 주세요.',true);$('#text-details').open=true;$('#source').focus();return;}const [grade,gradeLabel]=isSample?[3,'3학년 예시']:resolveGrade(text,fileLabel);const r=RecordEngine.inspect(text,grade,['format','flow','subject','activity','service','behavior','attendance'],190,10);findings=r.findings.map((f,id)=>({...f,id,done:false}));filter='all';$('#search').value='';document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.dataset.filter==='all'));$('#result-info').textContent=`${isSample?'체험용 · ':''}2026학년도 ${gradeLabel} · ${fileLabel} · ${r.students}개 학생 구간${r.structured?'':' · 영역 미인식: 원문 정리 필요'}. 인식 결과는 실제 학생 수와 다를 수 있습니다.`;$('#results').hidden=false;render();stage(true);};
+$('#analyze').onclick=()=>{const text=$('#source').value.trim();if(!text){status('파일을 첨부하거나 검토할 내용을 붙여넣어 주세요.',true);$('#text-details').open=true;$('#source').focus();return;}const profile=isSample?{grade:3,label:'3학년 예시'}:resolveGrade(text,fileLabel);
+const r=RecordEngine.inspect(text,profile.grade,['format','flow','subject','activity','service','behavior','attendance'],190,10);findings=r.findings.map((f,id)=>({...f,id,done:false}));filter='all';$('#search').value='';document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.dataset.filter==='all'));$('#result-info').textContent=`${isSample?'체험용 · ':''}2026학년도 ${profile.label} · ${fileLabel} · ${r.students}개 학생 구간${r.structured?'':' · 영역 미인식: 원문 정리 필요'}. 인식 결과는 실제 학생 수와 다를 수 있습니다.`;$('#results').hidden=false;render();openStage('results');};
 let resultMode='all';
 const expandedGroups={student:new Set(),title:new Set()};
 function setViewMode(mode){
@@ -497,12 +601,37 @@ function setViewMode(mode){
  document.querySelectorAll('[data-view-mode]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.viewMode===mode)));
 }
 document.querySelectorAll('[data-view-mode]').forEach(button=>button.onclick=()=>{setViewMode(button.dataset.viewMode);render();});
-function excerpt(f){const line=f.line||'';if(!line)return '';let words=[];
- if(f.matched&&Number.isInteger(f.offset)){const i=f.offset;return esc(line.slice(0,i))+'<mark class="issue-word">'+esc(f.title==='연속 공백 확인'?'␣'.repeat(f.matched.length):f.matched)+'</mark>'+esc(line.slice(i+f.matched.length))+(f.title==='문장 끝 온점 확인'?' [.]':'');}
- if(f.title==='날짜 표기 확인')words=(line.match(/\d{4}[-/.]\d{1,2}[-/.]\d{1,2}\.?/g)||[]).filter(x=>!/^\d{4}\.\d{2}\.\d{2}\.$/.test(x));
- if(f.title==='대회·성적·수상 관련 표현')words=line.match(/대회|입상|금상|수상|은상|동상/g)||[];
- let pos=0,out='';for(const w of words){const n=line.indexOf(w,pos);if(n>=0){out+=esc(line.slice(pos,n))+'<mark class="issue-word">'+esc(w)+'</mark>';pos=n+w.length;}}return out+esc(line.slice(pos));}
-function render(){const severities=['수정 검토','확인 필요','교사 확인'];$('#stats').innerHTML=severities.map(s=>`<div class="stat"><strong>${findings.filter(f=>f.severity===s&&!f.done).length}</strong>${s}</div>`).join('');const query=$('#search').value.toLowerCase();const list=findings.filter(f=>(filter==='all'||f.severity===filter)&&[f.student,f.area,f.title,f.suggestion,f.line].join(' ').toLowerCase().includes(query));const card=f=>`<article class="finding ${f.severity==='수정 검토'?'needs-edit':''} ${f.done?'done':''}"><div class="finding-head"><span class="badge ${f.severity==='확인 필요'?'verify':f.severity==='교사 확인'?'manual':''}">${f.severity}</span><span>${esc(f.student)} · ${esc(f.area)}</span></div><h3>${esc(f.title)}</h3>${f.line?`<div class="quote">${excerpt(f)}</div>`:''}<p>${esc(f.suggestion)}</p><div class="finding-foot"><span>${esc(f.basis)}${f.at?` · 추출 원문 ${f.at}행`:''}</span><label><input type="checkbox" data-done="${f.id}" ${f.done?'checked':''}> 확인 완료</label></div></article>`;
+function findingExcerpt(f){
+ const source=f.line||'';
+ if(!source)return '';
+ if(Number.isInteger(f.commaAt)){
+  const pos=f.commaAt;
+  return '<div class="quote">'+esc(source.slice(0,pos))+'<mark class="issue-word">'+esc(source[pos])+'</mark>'+esc(source.slice(pos+1))+'</div>';
+ }
+ if(f.title==='문장 끝 온점 확인'){
+  const last=source.match(/[가-힣]+$/u);
+  if(last)return '<div class="quote">'+esc(source.slice(0,last.index))+'<mark class="issue-word">'+esc(last[0])+'</mark><span class="issue-note" aria-label="이 위치에 온점 추가">[.]</span></div>';
+ }
+ let words=[];
+ if(f.title==='특수문자·문단 번호 확인')words=source.match(/[★☆※▶▷■□◆◇①-⑳]|(?:^|[:：]\s*)\d+[.)](?=\s)/g)||[];
+ else if(f.title==='서술형 항목의 영문 확인')words=(source.match(/[A-Za-z]+/g)||[]).filter(w=>!['kg','km','cm','mm','mL','ml','mg','g','m','L','kcal'].includes(w));
+ else if(f.matched)words=[f.matched];
+ else if(f.title==='날짜 표기 확인')words=(source.match(/\d{4}[-/.]\d{1,2}[-/.]\d{1,2}\.?/g)||[]).filter(date=>!/^\d{4}\.\d{2}\.\d{2}\.$/.test(date));
+ else if(f.title==='대회·성적·수상 관련 표현')words=source.match(/대회|수상|입상|금상|은상|동상|최우수상|우수상|[1-3]등/g)||[];
+ let html='',cursor=0;
+ const tokens=[...new Set(words.filter(Boolean))];
+ while(cursor<source.length&&tokens.length){
+  let start=source.length,word='';
+  for(const token of tokens){const pos=source.indexOf(token,cursor);if(pos>=0&&(pos<start||(pos===start&&token.length>word.length))){start=pos;word=token;}}
+  if(!word)break;
+  html+=esc(source.slice(cursor,start))+'<mark class="issue-word">'+esc(word)+'</mark>';
+  cursor=start+word.length;
+ }
+ html+=esc(source.slice(cursor));
+ if(f.title==='문장 끝 온점 확인')html+=' <span class="issue-note">온점 확인</span>';
+ return '<div class="quote">'+html+'</div>';
+}
+function render(){const severities=['수정 검토','확인 필요','교사 확인'];$('#stats').innerHTML=severities.map(s=>`<div class="stat"><strong>${findings.filter(f=>f.severity===s&&!f.done).length}</strong>${s}</div>`).join('');const query=$('#search').value.toLowerCase();const list=findings.filter(f=>(filter==='all'||f.severity===filter)&&[f.student,f.area,f.title,f.suggestion,f.line].join(' ').toLowerCase().includes(query));const card=f=>`<article class="finding ${f.severity==='수정 검토'?'needs-edit':''} ${f.done?'done':''}"><div class="finding-head"><span class="badge ${f.severity==='확인 필요'?'verify':f.severity==='교사 확인'?'manual':''}">${f.severity}</span><span>${esc(f.student)} · ${esc(f.area)}</span></div><h3>${esc(f.title)}</h3>${findingExcerpt(f)}<p>${esc(f.suggestion)}</p><div class="finding-foot"><span>${esc(f.basis)}${f.at?` · 추출 원문 ${f.at}행`:''}</span><label><input type="checkbox" data-done="${f.id}" ${f.done?'checked':''}> 확인 완료</label></div></article>`;
  const mode=resultMode;
  let rendered='';
  if(mode==='student'||mode==='title'){
@@ -535,5 +664,5 @@ $('#export').onclick=()=>{
   const blob=new Blob([data],{type:types[format]}),url=URL.createObjectURL(blob),a=document.createElement('a');reportUrls.add(url);a.href=url;a.download='2026_종합일람표_검토결과.'+format;a.click();setTimeout(()=>{URL.revokeObjectURL(url);reportUrls.delete(url);},1000);
  }catch(e){status(e.message||'보고서를 저장하지 못했습니다.',true);}
 };
-$('#rule-content').innerHTML=`<h2>기준 자료와 적용 범위</h2><p>교육부가 2026.02.19. 게시한 <a href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=316&boardSeq=105372&lev=0&m=030215" target="_blank" rel="noopener">2026학년도 학교생활기록부 기재요령</a>과 <a href="https://star.moe.go.kr/web/main/index.do" target="_blank" rel="noopener">학교생활기록부 종합지원포털</a>을 원문 확인 경로로 제공합니다. 이 도구는 전체 기재요령을 자동 판정하지 않으며, 아래 선택 기준을 점검합니다. 기준 확인일은 2026.12.03.입니다. 이후 변경 사항과 다른 학년도는 공식 자료를 다시 확인해야 합니다.</p><h2>교과학습 발달상황 · 학년별 자체 점검</h2><table><thead><tr><th>학년</th><th>확인 교과</th></tr></thead><tbody><tr><td>1·2학년</td><td>국어·수학·통합교과(3개 교과군). 바른 생활·슬기로운 생활·즐거운 생활 각각 확인.</td></tr><tr><td>3·4학년</td><td>국어·사회·도덕·수학·과학·체육·음악·미술·영어(9개)</td></tr><tr><td>5·6학년</td><td>국어·사회·도덕·수학·과학·실과·체육·음악·미술·영어(10개)</td></tr></tbody></table><p>단순 목표 나열을 넘어 실제 수행과 구체적인 성장 모습이 담겼는지 교사가 확인합니다. 특수교육 교육과정과 학생별 이수 상황은 별도로 판단해야 합니다.</p><h2>창의적 체험활동 · 봉사활동</h2><p>한 칸에 합쳐진 창체 내용에서 자율·자치활동, 동아리활동, 진로활동 각각의 관련 서술을 찾고, 보이지 않는 영역은 누락으로 판정합니다. (○○부) 동아리명, 영역명 없는 자율자치 활동, 자율자치→동아리→진로의 서술 순서를 함께 활용하는 자체 점검이며 봉사활동 실적도 확인합니다. 대회·수상 관련 단어는 문맥 확인 대상으로 표시합니다. 행사 이름만 바꾸는 우회 기재를 권하지 않습니다. 동아리·스포츠클럽명은 한글을 우선하며 부득이한 경우를 확인하고, 진로활동은 실제 활동과 역할을 살펴봅니다. 봉사활동은 실제 실시·인정된 실적을 대조하며 빈칸을 채우기 위해 실적을 만들지 않습니다.</p><h2>행동특성 및 종합의견 · 자체 점검</h2><p>학습·행동·인성과 학생의 특성이 드러나는 과목 한 가지 이상의 서술을 확인합니다. 체육·미술·음악을 모두 포함할 필요는 없습니다. 부정적인 특성이 있으면 변화 가능성도 함께 살펴봅니다. 종합일람표에 없는 누가기록과의 대조는 점검 항목에서 제외합니다. 관련 활동·특성 표현으로 점검하므로 최종 내용은 원문과 함께 확인하세요.</p><h2>출결상황 · 공식 기준과 학교 자체 기준 구분</h2><p>공식 기재요령의 출결상황(본문 58~59쪽)에서 개근 입력 위치는 ‘특기사항’입니다. 지각·조퇴·결과의 사유 입력 기준은 학교장이 정하며, 10회는 학교에서 정할 수 있는 예시입니다. 이 도구는 기본 10회를 학교 자체 비교값으로 사용합니다. 190일 역시 기본 비교값이므로 학생별 실제 수업일수를 확인하세요. 기타결석·출석인정 결석 등 모든 예외를 자동 판정하지 않습니다.</p><h2>맞춤법·표기 · 자체 점검</h2><p>자주 틀리는 맞춤법 목록, 날짜 형식(2026.03.01.-2026.08.31.), 서술형 항목의 온점·영문·특수문자·문단 번호를 점검합니다. 단위와 불가피한 표현은 교사가 판단합니다. 전체 맞춤법·문법 검사나 서술의 사실 검증을 대신하지 않습니다.</p>`;
+$('#rule-content').innerHTML=`<h2>기준 자료와 적용 범위</h2><p>교육부가 2026.02.19. 게시한 <a href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=316&boardSeq=105372&lev=0&m=030215" target="_blank" rel="noopener">2026학년도 학교생활기록부 기재요령</a>과 <a href="https://star.moe.go.kr/web/main/index.do" target="_blank" rel="noopener">학교생활기록부 종합지원포털</a>을 원문 확인 경로로 제공합니다. 이 도구는 전체 기재요령을 자동 판정하지 않으며, 아래 선택 기준을 점검합니다. 기준 확인일은 2026.12.03.입니다. 이후 변경 사항과 다른 학년도는 공식 자료를 다시 확인해야 합니다.</p><h2>교과학습 발달상황 · 학년별 자체 점검</h2><table><thead><tr><th>학년</th><th>확인 교과</th></tr></thead><tbody><tr><td>1·2학년</td><td>국어·수학·통합교과(3개 교과군). 바른 생활·슬기로운 생활·즐거운 생활 각각 확인.</td></tr><tr><td>3·4학년</td><td>국어·사회·도덕·수학·과학·체육·음악·미술·영어(9개)</td></tr><tr><td>5·6학년</td><td>국어·사회·도덕·수학·과학·실과·체육·음악·미술·영어(10개)</td></tr></tbody></table><p>단순 목표 나열을 넘어 실제 수행과 구체적인 성장 모습이 담겼는지 교사가 확인합니다. 특수교육 교육과정과 학생별 이수 상황은 별도로 판단해야 합니다.</p><h2>창의적 체험활동 · 봉사활동</h2><p>한 칸에 합쳐진 창체 내용에서 자율·자치활동, 동아리활동, 진로활동 각각의 관련 서술을 찾고, 보이지 않는 영역은 누락으로 판정합니다. (○○부) 동아리명, 영역명 없는 자율자치 활동, 자율자치→동아리→진로의 서술 순서를 함께 활용하는 자체 점검이며 봉사활동 실적도 확인합니다. 대회·수상 관련 단어는 문맥 확인 대상으로 표시합니다. 행사 이름만 바꾸는 우회 기재를 권하지 않습니다. 동아리·스포츠클럽명은 한글을 우선하며 부득이한 경우를 확인하고, 진로활동은 실제 활동과 역할을 살펴봅니다. 봉사활동은 실제 실시·인정된 실적을 대조하며 빈칸을 채우기 위해 실적을 만들지 않습니다.</p><h2>행동특성 및 종합의견 · 자체 점검</h2><p>학습·행동·인성과 학생의 특성이 드러나는 과목 한 가지 이상의 서술을 확인합니다. 체육·미술·음악을 모두 포함할 필요는 없습니다. 부정적인 특성이 있으면 변화 가능성도 함께 살펴봅니다. 종합일람표에 없는 누가기록과의 대조는 점검 항목에서 제외합니다. 관련 활동·특성 표현으로 점검하므로 최종 내용은 원문과 함께 확인하세요.</p><h2>출결상황 · 공식 기준과 학교 자체 기준 구분</h2><p>공식 기재요령의 출결상황(본문 58~59쪽)에서 개근 입력 위치는 ‘특기사항’입니다. 지각·조퇴·결과의 사유 입력 기준은 학교장이 정하며, 10회는 학교에서 정할 수 있는 예시입니다. 이 도구는 기본 10회를 학교 자체 비교값으로 사용합니다. 190일 역시 기본 비교값이므로 학생별 실제 수업일수를 확인하세요. 기타결석·출석인정 결석 등 모든 예외를 자동 판정하지 않습니다.</p><h2>문맥·문장 흐름</h2><p>같은 학생의 같은 서술 항목 안에서 문장 반복, 앞 내용을 가리키는 표현, 원인과 결과의 연결, 끝맺지 않은 설명을 살펴봅니다. 표시된 구절을 함께 읽고 자연스러운지 판단해 주세요.</p><h2>맞춤법·표기 · 자체 점검</h2><p>서술에 자주 쓰는 맞춤법과 띄어쓰기를 점검합니다. 결과에서 해당 구절과 수정 후보를 확인하세요. 문맥에 따라 표기가 달라지는 표현은 ‘확인 필요’로 표시합니다. 날짜 형식(2026.03.01.-2026.08.31.), 서술형 항목의 온점·영문·특수문자·문단 번호를 점검합니다. 단위와 불가피한 표현은 교사가 판단합니다. 전체 맞춤법·문법 검사나 서술의 사실 검증을 대신하지 않습니다.</p>`;
 </script><div id="copyright" class="copyright">©t1ssue_Jung</div></body></html>
