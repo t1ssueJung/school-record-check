@@ -68,7 +68,7 @@ h2,.guide h2{font-size:21px}.guide{padding:22px;background:#f5f6f9}.step,.upload
 <section id="review-view"><div id="attach-stage"><p class="stage-label">1 / 2 · 2026학년도 초등학교</p><div class="workspace"><div><section class="card upload-card" id="upload-area"><div class="card-heading"><h1 tabindex="-1">종합일람표 첨부</h1><button class="text-btn" id="sample">예시로 체험</button></div><label class="drop" id="drop"><input type="file" id="file" accept=".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.hwp,.hwpx,.txt" class="file-picker"><span class="upload-icon">↥</span><b>파일을 여기에 놓거나 클릭해 주세요</b><span>PDF · Word · Excel · PowerPoint · 한글</span><small>한 번에 1개 · 최대 20MB · 텍스트가 있는 문서</small></label><div id="file-status" role="status" class="file-status">파일을 첨부하면 추출한 내용을 먼저 확인할 수 있습니다.</div><button id="analyze" class="primary">종합일람표 점검 시작</button><p class="muted">상단·하단의 학교명 / 출력 일시 / IP / 출력자 형식 정보는 점검·보고서에서 자동 제외합니다.</p><details id="text-details"><summary>직접 붙여넣기 / 추출한 원문 확인</summary><p class="muted">학생별로 ‘학생: 이름’ 행을 넣고, ‘국어: 내용’처럼 영역과 내용을 한 줄에 작성하면 누락 점검이 더 정확합니다. 제공하신 종합일람표 양식은 학생별 열과 다음 페이지의 이어지는 내용을 연결합니다. 창체는 자율자치→동아리→진로 순서를 참고해 읽습니다. (○○부)로 시작하는 동아리와 영역명 없이 서술된 자율자치 활동도 찾으며, 관련 내용이 보이지 않는 영역은 수정 검토로 표시합니다. 자동 분리되지 않으면 아래 원문을 정리해 주세요.</p><textarea autocomplete="off" spellcheck="false" id="source" placeholder="학생: 예시학생&#10;국어: 읽기 활동에서 자신의 생각을 근거와 함께 설명함.&#10;자율·자치활동: ...&#10;행동특성 및 종합의견: ..."></textarea></details><div class="upload-footer"><span>◇ 서버에 파일을 저장하지 않습니다</span><button id="clear" class="text-btn">내용 지우기</button></div></section><div class="notice"><span>ⓘ</span><div><b>공식 기재요령과 학교 자체 기준을 구분해 점검합니다.</b><p>형식·누락·의심 표현을 찾아드리는 보조 도구입니다. 문맥과 실제 관찰 사실은 선생님이 최종 확인해 주세요.</p></div><button id="see-rules">기준 보기</button></div></div><div class="right-col"><section class="card guide"><div class="guide-icon">✦</div><h2>이런 부분을 살펴봐요</h2><p class="muted">작은 표기부터 학생의 성장까지</p><ul><li><span class="checkmark">✓</span><div><b>학년별 필수 교과</b><p>교과와 영역별 내용의 누락 여부</p></div></li><li><span class="checkmark">✓</span><div><b>구체적인 변화와 성장</b><p>활동 목표 나열, 추상적인 표현 확인</p></div></li><li><span class="checkmark">✓</span><div><b>기재에 유의할 표현</b><p>대회·수상, 영문과 특수문자 등</p></div></li><li><span class="checkmark">✓</span><div><b>맞춤법과 문장 마무리</b><p>자주 틀리는 표현과 온점 확인</p></div></li></ul><div class="tip"><b>선생님, 확인해 주세요</b><p>스캔본·암호 문서와 복잡한 표는 원문 추출이 제한될 수 있어요. 추출 내용이 원본과 같은지 먼저 살펴보세요.</p></div></section><section class="reference"><span class="book">▥</span><div><b>2026학년도 공식 기재요령</b><p>교육부 · 초등학교</p><a href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=316&boardSeq=105372&lev=0&m=030215" target="_blank" rel="noopener">공식 자료 열기 ↗</a></div></section><p class="right-note">기준 확인일 2026.12.03.<br>새 학년도 기준은 자동 갱신되지 않습니다.</p></div></div></div><section id="results" hidden class="results"><div class="title-row"><div><p class="stage-label">2 / 2 · 검토 결과</p><h2 tabindex="-1">검토 결과</h2><button id="to-attach" class="secondary">파일·원문으로 돌아가기</button><p id="result-info" class="muted"></p></div><div class="export-controls"><label for="export-format">저장 형식</label><select id="export-format"><option value="xlsx">Excel (.xlsx)</option><option value="docx">Word (.docx)</option><option value="hwp">한글 (.hwp)</option><option value="hml">한글 XML (.hml)</option><option value="txt">텍스트 (.txt)</option></select><button id="export" class="secondary">검토 결과 저장하기</button></div></div><p class="muted">Excel(.xlsx), Word(.docx), 한글(.hwp) 형식으로 저장할 수 있습니다. 선택한 파일은 이 기기에만 내려받습니다.</p><div id="stats" class="stats"></div><div class="result-toolbar"><div id="filters"><button class="filter active" data-filter="all">전체</button><button class="filter" data-filter="수정 검토">수정 검토</button><button class="filter" data-filter="확인 필요">확인 필요</button><button class="filter" data-filter="교사 확인">교사 확인</button></div><input id="search" placeholder="학생·영역·내용 검색" aria-label="검토 결과 검색"></div><div class="view-buttons" role="group" aria-label="결과 보기"><strong>결과 보기</strong><button type="button" data-view-mode="all" aria-pressed="true">전체 보기</button><button type="button" data-view-mode="student" aria-pressed="false">학생별 보기</button><button type="button" data-view-mode="title" aria-pressed="false">검토 사항별 보기</button></div><div id="result-list"></div></section></section>
 <section id="rules-view" hidden><div class="eyebrow">REVIEW STANDARD</div><h1>점검 기준 안내</h1><p class="subtitle">공식 자료와 선생님의 자체 검토 기준을 함께 살펴봅니다.</p><div class="card rules-card" id="rule-content"></div></section>
 <section id="help-view" hidden><div class="eyebrow">HELP</div><h1>차근차근 시작해 보세요.</h1><div class="card rules-card"><h2>파일을 확인하고, 내용을 검토하세요.</h2><p>종합일람표를 첨부하거나 원문을 붙여넣으세요. 추출된 원문을 확인한 후 점검을 시작합니다. 여러 학생은 ‘학생: 이름’ 행으로 분리할 수 있습니다. 결과의 원문 위치와 제안을 대조하고 ‘확인 완료’를 표시하세요.</p><h2>파일 형식 안내</h2><p>PDF(텍스트), DOCX, XLS/XLSX, PPTX, HWP 5.x, 한글 XML(HWPML), HWPX의 텍스트 추출을 시도합니다. 구형 DOC/PPT는 정확한 추출을 보장할 수 없어 DOCX/PPTX 또는 텍스트 PDF로 변환이 필요합니다. 이미지 스캔본의 OCR과 암호 문서 해제는 지원하지 않습니다. 표의 셀과 학생 구분이 유실되면 직접 정리해 주세요.</p><h2>검토 범위</h2><p>규칙 기반 점검입니다. 맞춤법 검사는 자주 틀리는 표현 목록에 한정되며, 모든 문법 오류를 찾는 인공지능 교정은 아닙니다. 성장은 표현 단서만 확인하고, 실제 활동·서술의 사실 여부는 교사가 확인합니다. 발견 사항이 없더라도 적합성을 보증하지 않습니다.</p><h2>개인정보와 보관</h2><p>첨부한 생활기록부 원문과 검토 내용은 현재 페이지의 메모리에서만 처리하며 서버·로컬 저장소·세션 저장소·IndexedDB에 저장하지 않습니다. 새로고침, 탭 닫기, 다른 페이지로 이동 시 원문·파일 선택·검토 결과·검색·확인 표시를 비우고 뒤로 가기로 돌아와도 복원하지 않습니다. 단순한 탭 전환은 검토 중인 내용을 유지합니다. ‘검토 결과 저장하기’를 직접 누른 경우에만 보고서가 기기에 저장됩니다. 첨부 전부터 기기에 있던 원본과 직접 내려받은 보고서는 이 페이지가 삭제하지 않습니다. 파일 해석 라이브러리는 외부 CDN에서 불러옵니다.</p><button class="secondary" id="back">검토실로 돌아가기</button></div></section>
-<footer><span><b>일람표 돋보기</b> &nbsp; 초등학교 종합일람표 검토</span><span>초등학교 생활기록부 자체 검토 도우미 · 수정판 2026.12.05.5</span></footer></main></div><script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script><script src="https://cdn.jsdelivr.net/npm/fflate@0.8.2/umd/index.js"></script><script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script><script>(function(root){
+<footer><span><b>일람표 돋보기</b> &nbsp; 초등학교 종합일람표 검토</span><span>초등학교 생활기록부 자체 검토 도우미 · 수정판 2026.12.05.8</span></footer></main></div><script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script><script src="https://cdn.jsdelivr.net/npm/fflate@0.8.2/umd/index.js"></script><script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script><script>(function(root){
 const names=['자율·자치활동','동아리활동','진로활동'];
 const club=/[（(]\s*[^()（）\n]{1,40}?부\s*[）)]|(?:합창|합주|방송|독서|도서|과학|미술|음악|연극|영화|영어|축구|농구|배구|배드민턴|탁구|댄스|무용|코딩|로봇|만화|공예|종이접기|수예|보드게임|생태|환경|오케스트라|관현악|풍물|국악)(?:부|반|클럽)|동아리(?:활동)?|스포츠\s*클럽/;
 // Registration entries separate passages and carry no club narrative.
@@ -86,11 +86,34 @@ const career=new RegExp([occupation,selfKnowledge,implicitSelf,workValues,goals,
 const autonomy=/학급운영|규칙(?:을)?제정|공동체생활.{0,20}약속|다문화(?:이해)?교육|문화적다양성|자율[·ㆍ]?자치|자율활동|자치활동|학급(?:회의|회|규칙|약속|자치|임원|역할)|학급의(?:규칙|약속)|학급에서.{0,20}(?:규칙|약속|역할)|학급을위해|학생(?:회|자치)|전교(?:회|임원)|(?:학급|전교|학생회|임원)(?:선거|선출)|1인1역|일인일역|학교(?:폭력|행사)|(?:안전|인성|인권|다문화|장애이해|성평등|민주|보건|건강|환경|디지털시민|정보통신윤리|재난|교통|통일|독도|생명존중|성폭력예방|흡연예방|약물오남용예방|인터넷중독예방|정보보호|개인정보보호|저작권|경제금융)교육|(?:화재|지진|재난)(?:대피|대응|예방)|대피훈련|심폐소생|응급처치|생존수영|물놀이안전|교통안전|보행안전|친구사랑|친구사랑주간|학교폭력예방|사이버폭력예방|생명존중|장애인의날|세계시민|민주시민|입학식|졸업식|시업식|종업식|개학식|수료식|학예회|현장체험|수학여행|수련활동|어울림한마당|운동회|체육행사|학급공동체|공동체의(?:규칙|약속)|학급문제|의견을모아.{0,12}(?:결정|해결)|다수결|학급의일/;
 function payload(text){return text.replace(/(?:자율\s*[·ㆍ]?\s*자치(?:활동)?|자율활동|자치활동|동아리활동|진로활동)\s*[:：]?\s*/g,'').replace(/[（(][^()（）\n]{1,40}?부[）)]/g,'').replace(/[\s:：/·ㆍ.,;()（）-]/g,'');}
 function meaningful(text){const p=payload(text).replace(/\d+(?:학기|시간|회|차시|년|월|일)?/g,'').replace(/^(?:시간|누계|참여시간)$/,'');return !!p&&!/^(?:(?:활동)?내용)?(?:없음|미기재|미입력|미실시|누락)$/.test(p);}
+function autonomyEvidence(raw,ordered){
+ const boundary=raw.search(new RegExp(registeredClub.source+'|'+club.source));
+ const prefix=boundary<0?raw:raw.slice(0,boundary);
+ const parts=prefix.replace(/[\u115f\u1160\u3164\ufeff\u200b]/g,'')
+  .replace(/(?:창의적\s*체험활동|특기사항|자율\s*[·ㆍ・]?\s*자치(?:활동)?|자율활동|자치활동)\s*[:：]?/g,' ')
+  .replace(/\d+\s*(?:학년도|학년|학기|시간|차시|회)(?:간)?/g,' ')
+  .split(/(?<=[!?。])|(?<=\.)(?!\d)/u);
+ const unclear=[];
+ for(const part of parts){
+  const t=part.trim(),key=t.replace(/[\s\p{P}\p{S}\d]/gu,'');
+  if(!key||/^(?:(?:활동|입력|기재|해당|실시|누계|시간|영역|내용|사항|기록|실적|없음|없습니다|공란|미기재|미작성|미실시|미입력|누락|없다|된|이|할|은|는))*$/u.test(key))continue;
+  if(/(?:기재|작성|입력|기록|등록|실시|참여)(?:되지|하지|되어있지|하지는|된바가|한바가)?(?:않|아니|못|없)|(?:기재|작성|입력|활동|기록)(?:된|한|할)?(?:내용|사항|실적)?[이가은는]?없/.test(key))continue;
+  if(/^(?:국어|수학|사회|과학|도덕|음악|미술|실과|영어|체육)\s*[:：]/.test(t))continue;
+  if(career.test(t)||/(?:동아리|스포츠클럽|청소년단체)/.test(key))continue;
+  if(/(?:미실시|미기재|미입력|참여하지않음|실시하지않음|활동없음)$/.test(key))continue;
+  const observation=/(?:함|음|됨|봄|임|짐|힘|킴|씀|름|춤|냄|앎|듦|감|움|쌓음|다짐|다)(?:[.。!?,'’”)]*)$/u.test(t);
+  const topic=autonomy.test(key)||/아동학대|성폭력|스마트폰.{0,12}과의존|장애인.{0,30}배려|사이버.{0,20}고운말|나눔을실천/.test(key);
+  if(!topic&&/(?:분수|소수)의?(?:덧셈|뺄셈|곱셈|나눗셈)|문단의중심문장|영어낱말의뜻/.test(key)){unclear.push(t);continue;}
+  if(observation&&(ordered||topic))return {present:true,text:t};
+  if(observation||topic)unclear.push(t);
+ }
+ return {present:false,text:unclear.join(' ')};
+}
 function sentenceStart(text,index){let start=0;for(let i=0;i<index;i++)if(/[.!?。\n]/.test(text[i])){if(text[i]==='.'&&/\d/.test(text[i-1]||'')&&/\d/.test(text[i+1]||''))continue;start=i+1;}while(/\s/.test(text[start]||'')&&start<index)start++;return start;}
 function analyze(text){
  text=String(text||'').replace(new RegExp(registeredClub.source,'g'),'\n\u241e\n');
  const markedClub=/[（(]\s*[^()（）:：]{1,60}?부\s*[）)]/.exec(text);
- const cm=markedClub||club.exec(text);let careerStart=-1;
+ const firstClub=club.exec(text);const cm=firstClub&&firstClub.index<(markedClub?.index??Infinity)?firstClub:markedClub||firstClub;let careerStart=-1;
  const search=new RegExp(career.source,'g');for(const m of text.matchAll(search)){let pos=sentenceStart(text,m.index);if(cm&&pos<=cm.index&&m.index>=cm.index+cm[0].length&&!meaningful(text.slice(cm.index+cm[0].length,m.index)))pos=m.index;if(!cm||pos>cm.index){careerStart=pos;break;}}
  // Order locates candidate passages. A position or a bare title is never evidence.
  const selfEnd=Math.min(cm?.index??text.length,careerStart<0?text.length:careerStart);
@@ -101,15 +124,15 @@ function analyze(text){
  const passages=narrative.split(/(?<=[!?。])|(?<=\.)(?!\d)/u);
  const evidence=passages.filter(part=>career.test(part)&&meaningful(part.replace(career,''))&&!/^\s*(?:진로활동|장래\s*희망|직업)\s*[:：]?\s*(?:없음|미기재|미입력|미실시)[.。]?\s*$/.test(part));
  const careerText=evidence.map(part=>part.trim()).join(' ');
- const normalized=self.replace(/[\s·ㆍ/]/g,'');
+ const selfEvidence=autonomyEvidence(self,!!cm||careerStart>0);
  const present={
-  [names[0]]:meaningful(self)&&(autonomy.test(normalized)||!!markedClub&&/[가-힣]/.test(payload(self))||/아동학대|성폭력|스마트폰과의존|장애인.{0,30}배려|사이버.{0,20}고운말/.test(normalized)||!cm&&careerStart>0&&/[가-힣](?:함|음|됨|임|짐|봄|다|힘|킴|씀|름|춤)[.!?。]?\s*$/.test(self.trim())),
+  [names[0]]:selfEvidence.present,
   [names[1]]:!!cm&&meaningful(clubText.slice(cm[0].length)),
   [names[2]]:evidence.length>0
  };
- return {present,passages:{[names[0]]:self.trim(),[names[1]]:clubText.trim(),[names[2]]:careerText.trim()}};
+ return {present,passages:{[names[0]]:selfEvidence.text,[names[1]]:clubText.trim(),[names[2]]:careerText.trim()}};
 }
-const api={analyze,meaningful};root.ActivityReview=api;if(typeof module!=='undefined')module.exports=api;
+const api={analyze,meaningful,autonomyEvidence};root.ActivityReview=api;if(typeof module!=='undefined')module.exports=api;
 })(typeof window==='undefined'?globalThis:window);
 </script><script>(function(root){
 const subjects=g=>g<=2?['국어','수학','바른 생활','슬기로운 생활','즐거운 생활']:['국어','사회','도덕','수학','과학',...(g>=5?['실과']:[]),'체육','음악','미술','영어'];
@@ -177,10 +200,28 @@ function checkKorean(content){
   report(match.index,match[0],'금세','문맥에 따른 맞춤법 확인','시간이 짧다는 뜻이면 ‘금세’로 씁니다. 물건의 값이나 시세를 뜻하면 ‘금새’가 맞습니다.');
  return result;
 }
-function reviewFlow(text,report){
+function officerDuplicateExempt(area,sentence){
+ if(!['창의적체험활동','자율자치활동','자율활동','자치활동','동아리활동','진로활동'].includes(norm(area)))return false;
+ return /(?<![가-힣])(?:(?:전교|학급|학년|학생|어린이|자치|동아리|우리반|반|회)\s*)*(?:부\s*)?회\s*장/.test(sentence);
+}
+function reviewSentences(text){
+ const result=[],stack=[];
+ const pairs={'(':')','（':'）','[':']','“':'”','‘':'’','「':'」','『':'』','"':'"'};
+ let start=0;
+ for(let i=0;i<text.length;i++){
+  const ch=text[i];
+  if(stack.length&&stack.at(-1)===ch){stack.pop();continue;}
+  if(pairs[ch]){stack.push(pairs[ch]);continue;}
+  if(stack.length||!/[.!?。]/.test(ch))continue;
+  if(ch==='.'&&/\d/.test(text[i-1]||'')&&/\d/.test(text[i+1]||''))continue;
+  if(text[i+1]&&!/\s/.test(text[i+1])&&!/(?:함|음|임|됨|봄|짐|다)$/.test(text.slice(start,i)))continue;
+  result.push(text.slice(start,i+1).trim());start=i+1;
+ }
+ result.push(text.slice(start).trim());return result.filter(Boolean);
+}
+function reviewFlow(text,report,area){
  // Keep dates and decimals intact. A visual line wrap alone does not end a sentence.
- const sentences=text.replace(/([.!?。])(?!(?<=\d\.)\d)/gu,'$1\u0000')
-  .split('\u0000').map(part=>part.trim()).filter(Boolean);
+ const sentences=reviewSentences(text);
  const connector=/^(그리고|또한|그러나|하지만|반면에|따라서|그러므로|그래서|그 결과)(?=[\s,])/;
  const topics=[/분수|방정식|도형|연산|곱셈|나눗셈/,/합창|가창|악보|연주|리듬/,/수채화|색채|채색|판화/,/달리기|줄넘기|축구|배드민턴/,/독서|독후감|줄거리|등장인물/];
  let previous='';
@@ -188,8 +229,8 @@ function reviewFlow(text,report){
   const pair=previous?previous+' '+current:current;
   const link=current.match(connector)?.[1];
   const before=previous.match(connector)?.[1];
-  if(previous&&current.replace(/[\s.!?。]/g,'')===previous.replace(/[\s.!?。]/g,'')){
-   report('같은 문장의 연속 반복',pair,'같은 관찰 내용이 연이어 나옵니다. 중복 입력인지 확인하세요.');
+  if(previous&&current.normalize('NFC').replace(/\s/g,'')===previous.normalize('NFC').replace(/\s/g,'')){
+   if(!officerDuplicateExempt(area,current))report('같은 문장의 연속 반복',pair,'같은 관찰 내용이 연이어 나옵니다. 중복 입력인지 확인하세요.');
   }else if(/^(?:따라서|그러므로|그러나|반면에|그 결과|이를 통해|이러한 경험을 통해)(?=[\s,])/.test(current)&&!previous){
    report('앞 내용을 가리키는 표현 확인',current,'항목의 첫 문장이 앞의 활동이나 판단을 가리킵니다. 무엇을 근거로 한 말인지 이 항목 안에서 알 수 있는지 확인하세요.');
   }else if(link&&link===before){
@@ -210,10 +251,11 @@ function checkClassDuplicates(records, titles, add){
   for(const [field,data] of Object.entries(record.fields)){
    if(/봉사|출결/.test(field))continue;
    const area=titles.find(label=>norm(label)===field)||field;
-   const narrative=data.text.replace(/[（(][^()（）\n]{1,80}(?:부|학교스포츠클럽|청소년단체)\s*[）)]/g,' ');
+   const narrative=data.text;
    // Keep decimal points and dates together. Visual line breaks within a cell are whitespace.
-   for(const part of narrative.split(/(?<!\d)\.+|\.(?!\d)|[!?。]+/u)){
+   for(const part of reviewSentences(narrative)){
     const sentence=part.trim().replace(/\s+/g,' ');
+    if(officerDuplicateExempt(area,sentence))continue;
     if(!/[가-힣]/.test(sentence)||!/[가-힣]\s*[가-힣]/.test(sentence)||titles.some(label=>norm(label)===norm(sentence)))continue;
     const key=sentence.normalize('NFC').replace(/\s+/g,'');
     if(!bySentence.has(key))bySentence.set(key,[]);
@@ -236,15 +278,23 @@ function checkClassDuplicates(records, titles, add){
  }
 }
 function checkServiceFormat(text,report){
+ // Normalize only parenthesized field markers. A visual wrap may split any syllable.
+ const joined=text.replace(/[（(]([^()（）]{1,70})[）)]/gu,(original,body)=>{
+  const token=body.replace(/\s+/gu,'');
+  if(/^(?:자율[·ㆍ・]?자치활동|동아리활동|진로활동)$/.test(token))
+   return '('+token.replace(/^자율[ㆍ・]?자치/,'자율·자치')+')';
+  if(/^\d+시간$/.test(token))return '('+token+')';
+  return original;
+ });
  const label=/^\((?:자율·자치활동|동아리활동|진로활동)\)/;
- const duration=/\([0-9]+시간\)$/;
- // A page wrap may occur inside a single entry. Recognize new labels and completed entries.
- const entries=text.trim().split(/(?=\((?:자율[·ㆍ]?\s*자치|동아리|진로)\s*활동\))|(?<=시간\))\s*(?=[가-힣(\d])|\n+(?=\s*\([^\n()]{1,20}활동\))/u);
+ const duration=/\(\d+시간\)$/;
+ const entries=joined.trim().split(/(?=\((?:자율·자치활동|동아리활동|진로활동)\))|(?<=시간\))\s*(?=[가-힣(\d])/u);
  for(const part of entries){
   const entry=part.trim();if(!entry)continue;
   const missing=[];
   if(!label.test(entry))missing.push('첫머리에 (자율·자치활동), (동아리활동), (진로활동) 중 하나를 입력하세요.');
   if(!duration.test(entry))missing.push('끝에 실제 봉사 시간을 (2시간)처럼 괄호 안에 입력하세요.');
+  if(label.test(entry)&&duration.test(entry)&&!/[가-힣a-zA-Z0-9]/.test(entry.replace(label,'').replace(duration,'')))missing.push('활동 영역과 시간 사이에 실제 봉사활동 내용을 입력하세요.');
   if(missing.length)report(entry,missing.join(' '));
  }
 }
@@ -258,7 +308,7 @@ function inspect(text,grade,enabled,days=190,repeat=10){
  // Repeated print headings can appear between fragments of one table cell.
  function printHeading(row){
   const compact=row.replace(/[\s|/·ㆍ:：()（）-]/g,'');
-  if(!compact)return true;
+  if(!compact)return !row.trim();
   if(/^(?:(?:\d{4}학년도?)?(?:학교생활기록부)?종합일람표|(?:\d{4}학년도?)?\d학년\d+반(?:종합일람표)?|[가-힣]{1,30}초등학교|\d{1,3}(?:쪽|페이지)|\d학년|\d+반)$/.test(compact))return true;
   if(/^\s*\d+\s*\/\s*\d+\s*$/.test(row))return true;
   return /^(?:번호|항목|성명|교과학습발달상황|창의적체험활동|행동특성및종합의견|출결상황|수업일수|결석일수|지각|조퇴|결과|특기사항|비고|봉사활동실적|자율자치동아리진로활동)+$/.test(compact);
@@ -327,7 +377,7 @@ function inspect(text,grade,enabled,days=190,repeat=10){
   for(const [field,data] of Object.entries(r.fields)){
    if(/봉사|출결/.test(field))continue;
    const label=titles.find(title=>norm(title)===field)||field;
-   reviewFlow(data.text,(title,excerpt,tip)=>add('교사 확인',title,excerpt,tip,'문맥·문장 흐름 자체 점검',0,label,r.name));
+   reviewFlow(data.text,(title,excerpt,tip)=>add('교사 확인',title,excerpt,tip,'문맥·문장 흐름 자체 점검',0,label,r.name),label);
   }
  }
  if(enabled.includes('subject')){
@@ -338,7 +388,8 @@ function inspect(text,grade,enabled,days=190,repeat=10){
   const blank=new RegExp('^(?:'+emptyTokens.join('|')+')*$');
   const hasContent=value=>{
    const cleaned=compact(value).replace(/[\p{Cf}\u115F\u1160\u3164\uFFA0]/gu,'').replace(/[0-9]+학기|[0-9]+/g,'');
-   return !blank.test(cleaned);
+   const residue=cleaned.replace(/(?:아직)?(?:입력|기재|작성|기록|등록)(?:(?:하|되|되어있|되어있지|되지|하지)?(?:지)?(?:않았습니다|않았음|않음|않습니다|아님)|전|예정)|(?:입력|기재|작성|기록)(?:된|한|할)?(?:내용|사항|실적)[이가은는]?(?:없습니다|없음|없다)/g,'');
+   return !blank.test(residue);
   };
   const observed=Object.hasOwn(r.fields,norm(section))||labels.some(label=>Object.hasOwn(r.fields,norm(label)));
   const values=new Map(labels.map(label=>[label,get(label)]));
@@ -378,8 +429,11 @@ function inspect(text,grade,enabled,days=190,repeat=10){
  const combined=get('창의적 체험활동');const activityResult=activityReview.analyze(combined);
  ['자율·자치활동','동아리활동','진로활동'].forEach(s=>{
   const separate=get(s)||(s==='자율·자치활동'?get('자율자치활동')||get('자율활동'):'');const t=separate||activityResult.passages[s]||combined;
-  const present=separate?activityReview.meaningful(separate):activityResult.present[s];
-  if(!present&&s==='자율·자치활동'&&!separate&&(activityReview.meaningful(activityResult.passages[s])||!Object.keys(r.fields).length))add('교사 확인','자율·자치활동 구간 확인',activityResult.passages[s],'원본에서 해당 활동의 서술 구간을 확인하세요.','창체 구간 판독',at('창의적 체험활동'),s);
+  const isSelf=s==='자율·자치활동';
+  const explicitSelf=isSelf&&['자율·자치활동','자율활동'].some(label=>Object.hasOwn(r.fields,norm(label)));
+  const selfCheck=explicitSelf?activityReview.autonomyEvidence(separate,true):null;
+  const present=explicitSelf?selfCheck.present:separate?activityReview.meaningful(separate):activityResult.present[s];
+  if(!present&&isSelf&&(selfCheck?selfCheck.text:activityResult.passages[s]||!Object.keys(r.fields).length))add('교사 확인','자율·자치활동 구간 확인',selfCheck?.text||activityResult.passages[s],'원본에서 해당 활동의 서술 구간을 확인하세요.','창체 구간 판독',at('창의적 체험활동'),s);
   else if(!present)add('수정 검토',s+' 내용 누락',t,'자율자치→동아리→진로 순서와 (○○부) 표기, 활동 관련 표현을 살펴본 결과, '+s+'에 해당하는 활동 서술이 없어 누락으로 판정했습니다. 실제 실시한 활동과 학생의 역할을 바탕으로 해당 내용을 보완하세요.','학교 자체 기준 · 창체 영역별 내용',at(combined?'창의적 체험활동':s),s);
   else if(s==='진로활동'&&!/역할|수행|참여|인터뷰|발표|탐색|체험|조사|계획|실천|탐구/.test(t))add('교사 확인','진로활동의 실제 활동·역할 확인',t,'학생이 실제 수행한 활동과 역할을 중심으로 기록되었는지 확인하세요.','기재요령 · 진로활동',at(combined?'창의적 체험활동':s),s);
   if(s==='동아리활동'&&present&&/[A-Za-z]+(?:부|클럽)|(?:동아리명|클럽명)\s*[:：]?\s*[A-Za-z]/.test(t))add('확인 필요','동아리·스포츠클럽 명칭 확인',t,'명칭은 한글 입력을 우선하며 부득이한 영문·한자 표기인지 확인하세요.','기재요령 · 동아리활동',at(combined?'창의적 체험활동':s),s);
@@ -493,7 +547,7 @@ function fromRows(rows){let layout=null,current=null;const records=[];let pendin
    layout=small?{number:0,name:1,subject:2,activity:3,service:4,behavior:5,days:6,absence:7,late:8,early:9,period:10,special:11,remark:12,min:13}:{number:n.indexOf('번호'),name:n.findIndex(v=>v.includes('성명')),subject:n.indexOf('교과학습발달상황'),activity:n.findIndex(v=>v.startsWith('창의적체험활동')),behavior:n.findIndex(v=>v==='행동특성및종합의견'),remark:n.indexOf('비고'),min:r.length};
    for(const [key,title] of Object.entries({number:'번호',subject:'교과학습발달상황',service:'봉사활동실적',behavior:'행동특성및종합의견'})){const pos=n.indexOf(title);if(pos>=0)layout[key]=pos;}
    layout.name=n.findIndex(v=>v.includes('성명'));
-   const activityColumn=n.findIndex(v=>v.startsWith('창의적체험활동'));if(activityColumn>=0)layout.activity=activityColumn;
+   const activityColumn=n.findIndex(v=>v.startsWith('창의적체험활동'));layout.activity=activityColumn;
    pending=3;continue;
   }
   if(!layout)continue;
@@ -528,18 +582,22 @@ function xmlRows(doc){const all=Array.from(doc.getElementsByTagName('*')),tag=n=
   return a?Number(a.value):undefined;
  }
  for(const t of tables){
-  const rr=find(t,['row','tr'],['table','tbl']),grid=[];
+  const rr=find(t,['row','tr'],['table','tbl']),grid=[],covered=[];
   for(const [i,rowNode] of rr.entries()){
    const cells=find(rowNode,['cell','td','tc'],['row','tr','table','tbl']);
    let cursor=attr(find(rowNode,['gridbefore'],['tc','td','cell'])[0],'val')??0;
    for(const cell of cells){
     const address=find(cell,['celladdr'],['table','tbl'])[0];
     const row=attr(address,'rowaddr')??attr(cell,'rowaddr')??i;
+    while(covered[row]?.has(cursor))cursor++;
     const col=attr(address,'coladdr')??attr(cell,'coladdr')??cursor;
     const gridSpan=find(cell,['gridspan'],['table','tbl'])[0];
     const cellSpan=find(cell,['cellspan'],['table','tbl'])[0];
     const span=attr(gridSpan,'val')??attr(cellSpan,'colspan')??attr(cell,'gridspan')??attr(cell,'colspan')??1;
     if(![row,col,span].every(Number.isSafeInteger)||row<0||row>10000||col<0||span<1||col+span>1000)throw Error('표의 셀 위치를 확인할 수 없습니다.');
+    const height=attr(cellSpan,'rowspan')??attr(cell,'rowspan')??1;
+    if(!Number.isSafeInteger(height)||height<1||row+height>10001||height*span>100000)throw Error('병합 셀의 범위를 확인할 수 없습니다.');
+    for(let y=row+1;y<row+height;y++){const slots=covered[y]||(covered[y]=new Set());for(let x=col;x<col+span;x++)slots.add(x);}
     const target=grid[row]||(grid[row]=[]);
     if(Object.hasOwn(target,col))throw Error('표의 셀 주소가 겹칩니다. XLSX 원본에서 확인해 주세요.');
     target[col]=text(cell).trimEnd();
