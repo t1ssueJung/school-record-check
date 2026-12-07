@@ -67,7 +67,7 @@ h2,.guide h2{font-size:21px}.guide{padding:22px;background:#f5f6f9}.step,.upload
 <header class="masthead"><div class="masthead-inner"><a class="wordmark" href="./" aria-label="일람표 돋보기 홈"><i aria-hidden="true"></i>일람표 돋보기</a><nav aria-label="주 메뉴"><button class="nav active" data-view="review">종합일람표 검토</button><button class="nav" data-view="rules">점검 기준</button><button class="nav" data-view="help">이용 안내</button></nav></div></header><div class="shell"><main>
 <section id="review-view"><div id="attach-stage"><p class="stage-label">1 / 2 · 2026학년도 초등학교</p><div class="workspace"><div><section class="card upload-card" id="upload-area"><div class="card-heading"><h1 tabindex="-1">종합일람표 첨부</h1><button class="text-btn" id="sample">예시로 체험</button></div><label class="drop" id="drop"><input type="file" id="file" accept=".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.hwp,.hwpx,.txt" class="file-picker"><span class="upload-icon">↥</span><b>파일을 여기에 놓거나 클릭해 주세요</b><span>PDF · Word · Excel · PowerPoint · 한글</span><small>한 번에 1개 · 최대 20MB · 텍스트가 있는 문서</small></label><div id="file-status" role="status" class="file-status">파일을 첨부하면 추출한 내용을 먼저 확인할 수 있습니다.</div><button id="analyze" class="primary">종합일람표 점검 시작</button><p class="muted">상단·하단의 학교명 / 출력 일시 / IP / 출력자 형식 정보는 점검·보고서에서 자동 제외합니다.</p><details id="text-details"><summary>직접 붙여넣기 / 추출한 원문 확인</summary><p class="muted">학생별로 ‘학생: 이름’ 행을 넣고, ‘국어: 내용’처럼 영역과 내용을 한 줄에 작성하면 누락 점검이 더 정확합니다. 제공하신 종합일람표 양식은 학생별 열과 다음 페이지의 이어지는 내용을 연결합니다. 창체는 자율자치→동아리→진로 순서를 참고해 읽습니다. (○○부)로 시작하는 동아리와 영역명 없이 서술된 자율자치 활동도 찾으며, 관련 내용이 보이지 않는 영역은 수정 검토로 표시합니다. 자동 분리되지 않으면 아래 원문을 정리해 주세요.</p><textarea autocomplete="off" spellcheck="false" id="source" placeholder="학생: 예시학생&#10;국어: 읽기 활동에서 자신의 생각을 근거와 함께 설명함.&#10;자율·자치활동: ...&#10;행동특성 및 종합의견: ..."></textarea></details><div class="upload-footer"><span>◇ 서버에 파일을 저장하지 않습니다</span><button id="clear" class="text-btn">내용 지우기</button></div></section><div class="notice"><span>ⓘ</span><div><b>공식 기재요령과 학교 자체 기준을 구분해 점검합니다.</b><p>형식·누락·의심 표현을 찾아드리는 보조 도구입니다. 문맥과 실제 관찰 사실은 선생님이 최종 확인해 주세요.</p></div><button id="see-rules">기준 보기</button></div></div><div class="right-col"><section class="card guide"><div class="guide-icon">✦</div><h2>이런 부분을 살펴봐요</h2><p class="muted">작은 표기부터 학생의 성장까지</p><ul><li><span class="checkmark">✓</span><div><b>학년별 필수 교과</b><p>교과와 영역별 내용의 누락 여부</p></div></li><li><span class="checkmark">✓</span><div><b>구체적인 변화와 성장</b><p>활동 목표 나열, 추상적인 표현 확인</p></div></li><li><span class="checkmark">✓</span><div><b>기재에 유의할 표현</b><p>대회·수상, 영문과 특수문자 등</p></div></li><li><span class="checkmark">✓</span><div><b>맞춤법과 문장 마무리</b><p>자주 틀리는 표현과 온점 확인</p></div></li></ul><div class="tip"><b>선생님, 확인해 주세요</b><p>스캔본·암호 문서와 복잡한 표는 원문 추출이 제한될 수 있어요. 추출 내용이 원본과 같은지 먼저 살펴보세요.</p></div></section><section class="reference"><span class="book">▥</span><div><b>2026학년도 공식 기재요령</b><p>교육부 · 초등학교</p><a href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=316&boardSeq=105372&lev=0&m=030215" target="_blank" rel="noopener">공식 자료 열기 ↗</a></div></section><p class="right-note">기준 확인일 2026.12.03.<br>새 학년도 기준은 자동 갱신되지 않습니다.</p></div></div></div><section id="results" hidden class="results"><div class="title-row"><div><p class="stage-label">2 / 2 · 검토 결과</p><h2 tabindex="-1">검토 결과</h2><button id="to-attach" class="secondary">파일·원문으로 돌아가기</button><p id="result-info" class="muted"></p></div><div class="export-controls"><label for="export-format">저장 형식</label><select id="export-format"><option value="xlsx">Excel (.xlsx)</option><option value="docx">Word (.docx)</option><option value="hwp">한글 (.hwp)</option><option value="hml">한글 XML (.hml)</option><option value="txt">텍스트 (.txt)</option></select><button id="export" class="secondary">검토 결과 저장하기</button></div></div><p class="muted">Excel(.xlsx), Word(.docx), 한글(.hwp) 형식으로 저장할 수 있습니다. 선택한 파일은 이 기기에만 내려받습니다.</p><div id="stats" class="stats"></div><div class="result-toolbar"><div id="filters"><button class="filter active" data-filter="all">전체</button><button class="filter" data-filter="수정 검토">수정 검토</button><button class="filter" data-filter="확인 필요">확인 필요</button><button class="filter" data-filter="교사 확인">교사 확인</button></div><input id="search" placeholder="학생·영역·내용 검색" aria-label="검토 결과 검색"></div><div class="view-buttons" role="group" aria-label="결과 보기"><strong>결과 보기</strong><button type="button" data-view-mode="all" aria-pressed="true">전체 보기</button><button type="button" data-view-mode="student" aria-pressed="false">학생별 보기</button><button type="button" data-view-mode="title" aria-pressed="false">검토 사항별 보기</button></div><div id="result-list"></div></section></section>
 <section id="rules-view" hidden><div class="eyebrow">REVIEW STANDARD</div><h1>점검 기준 안내</h1><p class="subtitle">공식 자료와 선생님의 자체 검토 기준을 함께 살펴봅니다.</p><div class="card rules-card" id="rule-content"></div></section>
-<section id="help-view" hidden><div class="eyebrow">HELP</div><h1>차근차근 시작해 보세요.</h1><div class="card rules-card"><h2>파일을 확인하고, 내용을 검토하세요.</h2><p>종합일람표를 첨부하거나 원문을 붙여넣으세요. 추출된 원문을 확인한 후 점검을 시작합니다. 여러 학생은 ‘학생: 이름’ 행으로 분리할 수 있습니다. 결과의 원문 위치와 제안을 대조하고 ‘확인 완료’를 표시하세요.</p><h2>파일 형식 안내</h2><p>PDF(텍스트), DOCX, XLS/XLSX, PPTX, HWP 5.x, 한글 XML(HWPML), HWPX의 텍스트 추출을 시도합니다. 구형 DOC/PPT는 정확한 추출을 보장할 수 없어 DOCX/PPTX 또는 텍스트 PDF로 변환이 필요합니다. 이미지 스캔본의 OCR과 암호 문서 해제는 지원하지 않습니다. 표의 셀과 학생 구분이 유실되면 직접 정리해 주세요.</p><h2>검토 범위</h2><p>규칙 기반 점검입니다. 맞춤법 검사는 자주 틀리는 표현 목록에 한정되며, 모든 문법 오류를 찾는 인공지능 교정은 아닙니다. 성장은 표현 단서만 확인하고, 실제 활동·서술의 사실 여부는 교사가 확인합니다. 발견 사항이 없더라도 적합성을 보증하지 않습니다.</p><h2>개인정보와 보관</h2><p>첨부한 생활기록부 원문과 검토 내용은 현재 페이지의 메모리에서만 처리하며 서버·로컬 저장소·세션 저장소·IndexedDB에 저장하지 않습니다. 새로고침, 탭 닫기, 다른 페이지로 이동 시 원문·파일 선택·검토 결과·검색·확인 표시를 비우고 뒤로 가기로 돌아와도 복원하지 않습니다. 단순한 탭 전환은 검토 중인 내용을 유지합니다. ‘검토 결과 저장하기’를 직접 누른 경우에만 보고서가 기기에 저장됩니다. 첨부 전부터 기기에 있던 원본과 직접 내려받은 보고서는 이 페이지가 삭제하지 않습니다. 파일 해석 라이브러리는 외부 CDN에서 불러옵니다.</p><button class="secondary" id="back">검토실로 돌아가기</button></div></section>
+<section id="help-view" hidden><div class="eyebrow">HELP</div><h1>차근차근 시작해 보세요.</h1><div class="card rules-card"><h2>파일을 확인하고, 내용을 검토하세요.</h2><p>종합일람표를 첨부하거나 원문을 붙여넣으세요. 추출된 원문을 확인한 후 점검을 시작합니다. 여러 학생은 ‘학생: 이름’ 행으로 분리할 수 있습니다. 결과의 원문 위치와 제안을 대조하고 ‘확인 완료’를 표시하세요.</p><h2>파일 형식 안내</h2><p>PDF(텍스트), DOCX, XLS/XLSX, PPTX, HWP 5.x, 한글 XML(HWPML), HWPX의 텍스트 추출을 시도합니다. 구형 DOC/PPT는 정확한 추출을 보장할 수 없어 DOCX/PPTX 또는 텍스트 PDF로 변환이 필요합니다. 이미지 스캔본의 OCR과 암호 문서 해제는 지원하지 않습니다. 표의 셀과 학생 구분이 유실되면 직접 정리해 주세요.</p><h2>검토 범위</h2><p>매번 맞춤법과 띄어쓰기를 함께 점검합니다. 학교 자체 기준에 따라 ‘경청하고, 협력함.’은 ‘경청하고 협력함.’으로 제안합니다. 나열에 쓰인 쉼표는 유지하세요. 등록된 규칙으로 찾지 못하는 오류가 있으므로 원문을 함께 읽어 주세요. 성장은 표현 단서만 확인하고, 실제 활동·서술의 사실 여부는 교사가 확인합니다. 발견 사항이 없더라도 적합성을 보증하지 않습니다.</p><h2>개인정보와 보관</h2><p>첨부한 생활기록부 원문과 검토 내용은 현재 페이지의 메모리에서만 처리하며 서버·로컬 저장소·세션 저장소·IndexedDB에 저장하지 않습니다. 새로고침, 탭 닫기, 다른 페이지로 이동 시 원문·파일 선택·검토 결과·검색·확인 표시를 비우고 뒤로 가기로 돌아와도 복원하지 않습니다. 단순한 탭 전환은 검토 중인 내용을 유지합니다. ‘검토 결과 저장하기’를 직접 누른 경우에만 보고서가 기기에 저장됩니다. 첨부 전부터 기기에 있던 원본과 직접 내려받은 보고서는 이 페이지가 삭제하지 않습니다. 파일 해석 라이브러리는 외부 CDN에서 불러옵니다.</p><button class="secondary" id="back">검토실로 돌아가기</button></div></section>
 <footer><span><b>일람표 돋보기</b> &nbsp; 초등학교 종합일람표 검토</span><span>초등학교 생활기록부 자체 검토 도우미 · 수정판 2026.12.05.13</span></footer></main></div><script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script><script src="https://cdn.jsdelivr.net/npm/fflate@0.8.2/umd/index.js"></script><script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script><script>(function(root){
 const names=['자율·자치활동','동아리활동','진로활동'];
 const club=/[（(]\s*[^()（）\n]{1,40}?부\s*[）)]|(?:합창|합주|방송|독서|도서|과학|미술|음악|연극|영화|영어|축구|농구|배구|배드민턴|탁구|댄스|무용|코딩|로봇|만화|공예|종이접기|수예|보드게임|생태|환경|오케스트라|관현악|풍물|국악)(?:부|반|클럽)|동아리(?:활동)?|스포츠\s*클럽/;
@@ -175,43 +175,94 @@ const spellingPairs=[
  ['설겆이','설거지'],['오랫만','오랜만'],['뵈요','봬요'],['되요','돼요'],
  ['할께','할게'],['갈께','갈게'],['할려고','하려고'],['할려는','하려는'],
  ['깨닳','깨달'],['어떻해','어떡해'],
- ['일일히','일일이'],['곰곰히','곰곰이'],['꼼꼼이','꼼꼼히'],['열심이 참여','열심히 참여'],
+ ['일일히','일일이'],['곰곰히','곰곰이'],['꼼꼼이','꼼꼼히'],['열심이 참여','열심히 참여'],['됌','됨'],['되었슴','되었음'],['했슴','했음'],['있슴','있음'],['없슴','없음'],['되서','돼서'],['되야','돼야'],['돼는','되는'],['돼며','되며'],['됫','됐'],
  ['꾸준희','꾸준히'],['서슴치','서슴지'],['치뤘','치렀'],
- ['맞추법','맞춤법'],['희안','희한']
+ ['맞추법','맞춤법'],['희안','희한'],
+ ["됀","된"],["됨니다","됩니다"],["됄","될"],["돼었","되었"],
+ ["돼어","되어"],["돼고","되고"],["되였","되었"],["않하","안 하"],
+ ["않함","안 함"],["바램니다","바랍니다"],["께획","계획"],["계흭","계획"],
+ ["깨닺","깨닫"],["깨닿음","깨달음"],["깨닮","깨달음"],["원할히","원활히"],
+ ["원할한","원활한"],["꼼꼼하개","꼼꼼하게"],["뚜렸","뚜렷"],["뚜렷히","뚜렷이"],
+ ["꿋꿋히","꿋꿋이"],["틈틈히","틈틈이"],["일찍히","일찍이"],["웬지","왠지"],
+ ["왠일","웬일"],["오랜동안","오랫동안"],["서툴르","서투르"],["익숙치","익숙지"],
+ ["설레임","설렘"],["바꼈","바뀌었"],["바뀌였","바뀌었"],["갖쳐","갖춰"],
+ ["갖추움","갖춤"],["헷깔","헷갈"],["달성율","달성률"],["참여률","참여율"],
+ ["확율","확률"],["성공율","성공률"],["백분률","백분율"],["리더쉽","리더십"],
+ ["워크샾","워크숍"],["메세지","메시지"],["컨텐츠","콘텐츠"],["케릭터","캐릭터"],
+ ["프리젠테이션","프레젠테이션"],["데이타","데이터"]
 ];
+function attachParticle(noun,p){
+ const final=(noun.charCodeAt(noun.length-1)-44032)%28;
+ const pair=['은는','이가','을를','과와'].find(x=>p.length===1&&x.includes(p));
+ return noun+(pair?pair[final?0:1]:p);
+}
 const spacingChecks=[
- // Require an inflected predicate and an existence verb, avoiding words such as 선수 and 수업.
- [/([가-힣]*[갈낼될들볼쓸울일줄질킬풀할힐칠실]|읽을|먹을|찾을|받을|있을|없을|배울|만들|알)[ ]*수[ ]*(있|없)(음|었|으|는|게|다|고|지|어|도|기|도록|습니다|으며|을)/gu,
-  (m,verb,exist,ending)=>verb+' 수 '+exist+ending],
- [/(하는|되는|있는|없는|한|된|인)것(을|이|은|도|에|과|으로|처럼|만|임)/gu,
-  (m,ending,particle)=>ending+' 것'+particle],
- [/(배운|익힌|정한|약속한|계획한)대로/gu,(m,ending)=>ending+' 대로'],
- [/(활동|수업|발표|연습|회의|실험|토의|놀이)중(에는|에도|에|이다|임|인|이었다|이었)/gu,
-  (m,noun,ending)=>noun+' 중'+ending],
- [/(참여|협력|발표|표현|연습|도전|노력)할때/gu,(m,noun)=>noun+'할 때'],
- [/(참여|협력|발표|표현|연습|도전|노력)할뿐/gu,(m,noun)=>noun+'할 뿐']
+ [/(할|될|볼|쓸|읽을|풀|만들|배울) +줄(알|모르)/gu,(_,v,t)=>v+' 줄 '+t],
+ [/(수업|쉬는|점심)시간(?=[에을이은도 ,.]|$)/gu,(_,v)=>v+' 시간'],
+ [/(두|세|여러)명(?=[이을의과씩 ,.]|$)/gu,(_,v)=>v+' 명'],
+ [/(할|될|볼|쓸|읽을|풀|만들|배울) *줄 *(알|모르)/gu,(_,v,t)=>v+' 줄 '+t],
+ [/(친구|사람|학생|모둠원) +들(?=[이을의과에게은도 ,.]|$)/gu,(_,v)=>v+'들'],
+ [/(할|하는|될|되는|있는|없는|배운|익힌) +것 +(을|이|은|도|에|과|으로)(?![가-힣])/gu,(_,v,p)=>v+' 것'+p],
+ [/(할|하는|될|되는|있는|없는|배운|익힌)점(?=[을이은도 ,.]|$)/gu,(_,v)=>v+' 점'],
+ [/(할|하는|될|되는|있는|없는|배운|익힌)바(?=[를가 ,.]|$)/gu,(_,v)=>v+' 바'],
+ [/(할|하는|될|되는|있는|없는|배운|익힌)것같/gu,(_,v)=>v+' 것 같'],
+ // Common adnominal endings in school observations.
+ [/([가-힣]+) *수 *(있|없)(음|었|으|는|게|다|고|지|어|도|기|도록|습니다|을|다면|지만|거나|죠|네|(?=[ .,]|$))/gu,
+  (m,v,e,t)=>(v.charCodeAt(v.length-1)-44032)%28===8?v+' 수 '+e+t:m],
+ [/(하는|되는|있는|없는|보이는|하려는|배운|익힌|느낀|알게 된|한|된|할|될|인)것(?=[을이은도에과만임으처 .,]|$)/gu,(_,v)=>v+' 것'],
+ [/(배운|익힌|정한|들은|본|느낀|약속한|계획한|하는|한)대로/gu,(_,v)=>v+' 대로'],
+ [/(활동|수업|발표|연습|회의|실험|토의|놀이|학습|토론|독서|관찰|체험)중(?=에|이|임|인|에도|의|[, .]|$)/gu,(_,v)=>v+' 중'],
+ [/(할|될|볼|갈|쓸|줄|풀|읽을|먹을|배울|만들|있을|없을|했을|하는|배운|익힌)(때|뿐|만큼)/gu,(_,v,n)=>v+' '+n],
+ [/(하는|되는|있는|없는|배운|익힌|한)(데)(?=에|도움|필요|관심|어려움| +(?:도움|필요|관심|어려움|시간|능숙|적극|활용))/gu,(_,v)=>v+' 데'],
+ [/(활동|수업|발표|연습|실험|학습|독서|토론|관찰)(후|전|시)(?=에|에도|에는|부터|까지|[ ,.]|$)/gu,(_,v,n)=>v+' '+n],
+ [/(친구|사람|학생|모둠원|선생님|자신|의견|생각|과제|수업|활동|학습|규칙|역할|문제|내용|작품|태도|능력|모습|마음|방법|경험|발표)(들)? +(에게|에서|으로|처럼|보다|까지|부터|와|과|을|를|은|는|의|도|가)(?![가-힣])/gu,(_,n,d,p)=>attachParticle(n+(d||''),p)],
+ [/(참여|협력|발표|표현|연습|도전|노력|이해|존중|배려|실천|관찰|해결|수행|탐구|설명|활용) +(하(?:며|고|는|여|였|기|다|지|도록)|함|한(?=다| )|할|했|해(?=서|도|\.| ))/gu,(_,n,v)=>n+v],
+ [/(적극|능동|자발|창의|구체|논리|체계|긍정|협력|주도|지속|효과) +적(으로|인|임|이다)/gu,(_,v,t)=>v+'적'+t],
+ [/(할|될|볼|쓸|읽을|풀|만들|배울) +수록/gu,(_,v)=>v+'수록'],
+ [/(할|될|볼|쓸|읽을|풀|만들|배울) +수 +록/gu,(_,v)=>v+'수록'],
+ [/(뿐만)아니라/gu,()=> '뿐만 아니라'],
+
+ [/(스스로|서로|함께|꾸준히|성실히|적극적으로|열심히)(참여|협력|노력|해결|수행|발표|실천|탐구|배려|학습)/gu,(_,a,b)=>a+' '+b],
+ [/할 +수 +있 +음/gu,()=> '할 수 있음'],
+ [/(몇|여러|두|세)가지/gu,(_,v)=>v+' 가지'],
+ [/([가-힣]) +([.!?,，])/gu,(_,a,b)=>a+b],
+ [/([가-힣](?:함|음|임|됨|줌|봄|냄|씀|짐|다)\.)(?=[가-힣])/gu,(_,v)=>v+' ']
 ];
 function checkKorean(content){
  const result=[],seen=new Set();
  function report(index,original,correct,title='맞춤법 확인',context=''){
   if(original===correct)return;
-  const key=title+'|'+original+'|'+correct;
+  const key=index+'|'+title+'|'+original+'|'+correct;
   if(seen.has(key))return;
   seen.add(key);
-  const excerpt=content.slice(Math.max(0,index-18),index+original.length+20).trim();
-  result.push({level:context?'확인 필요':'수정 검토',title,excerpt,original,
+  const start=Math.max(0,index-18);
+  const excerpt=content.slice(start,index+original.length+20);
+  result.push({level:context?'확인 필요':'수정 검토',title,excerpt,original,offset:index-start,
    tip:context||('‘'+original+'’ → ‘'+correct+'’')});
  }
  for(const m of content.matchAll(/(?<=\S) {2,}(?=\S)/gu))report(m.index,m[0],' ','연속 공백 확인','단어 사이의 연속된 공백을 한 칸으로 줄이세요.');
  for(const [bad,good] of spellingPairs){
-  const index=content.indexOf(bad);
-  if(index>=0)report(index,bad,good);
+  for(let index=content.indexOf(bad);index>=0;index=content.indexOf(bad,index+bad.length))report(index,bad,good);
  }
  for(const [rule,replace] of spacingChecks){
   for(const match of content.matchAll(rule))report(match.index,match[0],replace(...match),'띄어쓰기 확인');
  }
  for(const match of content.matchAll(/(?<![가-힣])금새(?![가-힣])/gu))
   report(match.index,match[0],'금세','문맥에 따른 맞춤법 확인','시간이 짧다는 뜻이면 ‘금세’로 씁니다. 물건의 값이나 시세를 뜻하면 ‘금새’가 맞습니다.');
+ for(const m of content.matchAll(/(친구|학생|모둠원|자신|의견|생각|과제|수업|활동|학습|규칙|역할|문제|내용|작품|태도|능력|모습|마음|방법|경험|발표|책임감|이야기|친구들|사람|선생님)(은|는|이|가|을|를|과|와)(?![가-힣])/gu)){
+  const [,noun,p]=m;
+  report(m.index,m[0],attachParticle(noun,p),'조사 확인');
+ }
+ for(const m of content.matchAll(/(?:않되|않됨|안되|안 되|못하다|못 하다|한번|한 번|로써(?![가-힣])|로서(?![가-힣]))/gu)){
+  const w=m[0];
+  const tip=
+   /번/.test(w)?'횟수가 한 차례이면 ‘한 번’, 시험 삼아 해 본다는 뜻이면 ‘한번’입니다.':
+   /로/.test(w)?'자격이나 지위는 ‘로서’, 수단이나 방법은 ‘로써’를 씁니다.':
+   /못/.test(w)?'능력이 부족하면 ‘못하다’, 사정상 할 수 없으면 ‘못 하다’로 씁니다.':
+   w.startsWith('않')?'‘않’ 대신 ‘안’을 씁니다. 뜻에 따라 ‘안 되다’ 또는 ‘안되다’를 선택하세요.':
+   '금지나 단순 부정은 ‘안 되다’, 일이 잘 이루어지지 않는다는 뜻은 ‘안되다’입니다.';
+  report(m.index,w,null,'문맥에 따른 표기 확인',tip);
+ }
  return result;
 }
 function officerDuplicateExempt(area,sentence){
@@ -355,12 +406,13 @@ function inspect(text,grade,enabled,days=190,repeat=10){
  if(found){area=found;field=norm(found);content=sep>=0?line.slice(sep+1).trim():'';narrative=!/봉사|출결/.test(found);if(!rec.fields[field])rec.fields[field]={text:'',at:i+1};}
  if(!field)return;
  if(content)rec.fields[field].lastAt=i+1;
- if(field){rec.fields[field].text+=(rec.fields[field].text?'\n':'')+content;}
+ if(field){const data=rec.fields[field];(data.rows??=[]).push({start:data.text.length+(data.text?1:0),at:i+1});rec.fields[field].text+=(rec.fields[field].text?'\n':'')+content;}
  if(!content)return;
- if(enabled.includes('format')){
  for(const issue of checkKorean(content)){
   add(issue.level,issue.title,issue.excerpt,issue.tip,'맞춤법·띄어쓰기 자체 점검',i+1,area,who,issue.original);
+  out[out.length-1].offset=issue.offset;
  }
+ if(enabled.includes('format')){
  if(narrative){
  const withoutUnits=content.replace(/\b(?:\d+(?:\.\d+)?\s*)?(?:kg|km|cm|mm|mL|ml|mg|g|m|L|℃|%|kcal)\b/g,'');
  if(/[a-zA-Z]/.test(withoutUnits))add('확인 필요','서술형 항목의 영문 확인',line,'한글로 표현할 수 있는지 확인하세요. 단위, 부득이한 고유명사 등은 문맥에 따라 판단하세요.','서술형 표기 유의',i+1);
@@ -386,6 +438,20 @@ function inspect(text,grade,enabled,days=190,repeat=10){
     const terminal=!after.trim();
     const nextSentence=/(?:함|였음|했음|보임|있음|없음|했습니다|하였다|했다)$/.test(before)
       && /^\s*(?:또한|그러나|한편|이후|다음으로|그 결과|반면에)\s+[가-힣]/u.test(after);
+    // School style applies to linked clauses. Preserve lists, numbers and quoted speech.
+    const word=before.match(/[가-힣]+$/u)?.[0]||'';
+    const quoted=/(?:“[^”]*|‘[^’]*|"[^"\n]*)$/u.test(before.replace(/"[^"]*"/g,''));
+    const noun=/^(?:사고|광고|원고|참고|창고|재고|수고|중고|최고|경고|예고|로고|그리고|하지만|그러면서|그러므로|그러나|도서|교과서|무엇보다|또한|왜냐하면)$/u.test(word);
+    const linked=!quoted&&!noun&&!(word==="보고"&&/^\s*(?:발표|토의|토론|기록|평가)(?:[,，]|를|와| 및)/u.test(after))&&/(?:[가-힣]고|[가-힣]며|면서|지만|거나|므로|도록|는데|은데|아서|어서|여서|해서|되어|하여|위해|대해|의해|보여|지켜|살펴|이어|있어|없어|받아|찾아|맞춰|통해|하고자|하되|더라도|다면|으면|면서도|함으로써|함에도)$/u.test(word);
+    if(!terminal&&linked&&/^\s*[가-힣A-Za-z0-9“‘(]/u.test(after)){
+     const left=body.slice(Math.max(0,match.index-45),match.index);
+     const right=after.trimStart().match(/^[^\s,，.!?]+/u)?.[0]||'';
+     add('수정 검토','문장 연결 쉼표 삭제',left+match[0]+after.slice(0,38),
+      '학교 자체 기준에 따라 이어지는 두 구절 사이의 쉼표를 빼고 한 칸 띄어 쓰세요. ‘'+word+match[0]+' '+right+'’ → ‘'+word+' '+right+'’',
+      '학교 자체 기준 · 문장 연결',data.rows?.findLast(row=>row.start<=match.index)?.at||data.at,commaLabel,r.name);
+     out[out.length-1].commaAt=left.length;
+     continue;
+    }
     if(!terminal&&!nextSentence)continue;
     const left=body.slice(Math.max(0,match.index-45),match.index);
     const excerpt=left+match[0]+after.slice(0,38);
@@ -804,6 +870,10 @@ document.querySelectorAll('[data-view-mode]').forEach(button=>button.onclick=()=
 function findingExcerpt(f){
  const source=f.line||'';
  if(!source)return '';
+ if(Number.isInteger(f.offset)&&f.matched){
+  const pos=f.offset,end=pos+f.matched.length;
+  return '<div class="quote">'+esc(source.slice(0,pos))+'<mark class="issue-word" style="white-space:pre-wrap">'+esc(source.slice(pos,end))+'</mark>'+esc(source.slice(end))+'</div>';
+ }
  if(Number.isInteger(f.commaAt)){
   const pos=f.commaAt;
   return '<div class="quote">'+esc(source.slice(0,pos))+'<mark class="issue-word">'+esc(source[pos])+'</mark>'+esc(source.slice(pos+1))+'</div>';
@@ -874,5 +944,5 @@ $('#export').onclick=()=>{
   const blob=new Blob([data],{type:types[format]}),url=URL.createObjectURL(blob),a=document.createElement('a');reportUrls.add(url);a.href=url;a.download='2026_종합일람표_검토결과.'+format;a.click();setTimeout(()=>{URL.revokeObjectURL(url);reportUrls.delete(url);},1000);
  }catch(e){status(e.message||'보고서를 저장하지 못했습니다.',true);}
 };
-$('#rule-content').innerHTML=`<h2>기준 자료와 적용 범위</h2><p>교육부가 2026.02.19. 게시한 <a href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=316&boardSeq=105372&lev=0&m=030215" target="_blank" rel="noopener">2026학년도 학교생활기록부 기재요령</a>과 <a href="https://star.moe.go.kr/web/main/index.do" target="_blank" rel="noopener">학교생활기록부 종합지원포털</a>을 원문 확인 경로로 제공합니다. 이 도구는 전체 기재요령을 자동 판정하지 않으며, 아래 선택 기준을 점검합니다. 기준 확인일은 2026.12.03.입니다. 이후 변경 사항과 다른 학년도는 공식 자료를 다시 확인해야 합니다.</p><h2>교과학습 발달상황 · 학년별 자체 점검</h2><table><thead><tr><th>학년</th><th>확인 교과</th></tr></thead><tbody><tr><td>1·2학년</td><td>국어·수학·통합교과(3개 교과군). 바른 생활·슬기로운 생활·즐거운 생활 각각 확인.</td></tr><tr><td>3·4학년</td><td>국어·사회·도덕·수학·과학·체육·음악·미술·영어(9개)</td></tr><tr><td>5·6학년</td><td>국어·사회·도덕·수학·과학·실과·체육·음악·미술·영어(10개)</td></tr></tbody></table><p>단순 목표 나열을 넘어 실제 수행과 구체적인 성장 모습이 담겼는지 교사가 확인합니다. 특수교육 교육과정과 학생별 이수 상황은 별도로 판단해야 합니다.</p><h2>창의적 체험활동 · 봉사활동</h2><p>한 칸에 합쳐진 창체 내용에서 자율·자치활동, 동아리활동, 진로활동 각각의 관련 서술을 찾고, 보이지 않는 영역은 누락으로 판정합니다. (○○부) 동아리명, 영역명 없는 자율자치 활동, 자율자치→동아리→진로의 서술 순서를 함께 활용하는 자체 점검이며 봉사활동 실적도 확인합니다. 대회·수상 관련 단어는 문맥 확인 대상으로 표시합니다. 행사 이름만 바꾸는 우회 기재를 권하지 않습니다. 동아리·스포츠클럽명은 한글을 우선하며 부득이한 경우를 확인하고, 진로활동은 실제 활동과 역할을 살펴봅니다. 봉사활동은 실제 실시·인정된 실적을 대조하며 빈칸을 채우기 위해 실적을 만들지 않습니다.</p><h2>행동특성 및 종합의견 · 자체 점검</h2><p>학습·행동·인성과 학생의 특성이 드러나는 과목 한 가지 이상의 서술을 확인합니다. 체육·미술·음악을 모두 포함할 필요는 없습니다. 부정적인 특성이 있으면 변화 가능성도 함께 살펴봅니다. 종합일람표에 없는 누가기록과의 대조는 점검 항목에서 제외합니다. 관련 활동·특성 표현으로 점검하므로 최종 내용은 원문과 함께 확인하세요.</p><h2>출결상황 · 공식 기준과 학교 자체 기준 구분</h2><p>공식 기재요령의 출결상황(본문 58~59쪽)에서 개근 입력 위치는 ‘특기사항’입니다. 지각·조퇴·결과의 사유 입력 기준은 학교장이 정하며, 10회는 학교에서 정할 수 있는 예시입니다. 이 도구는 기본 10회를 학교 자체 비교값으로 사용합니다. 190일 역시 기본 비교값이므로 학생별 실제 수업일수를 확인하세요. 기타결석·출석인정 결석 등 모든 예외를 자동 판정하지 않습니다.</p><h2>문맥·문장 흐름</h2><p>같은 학생의 같은 서술 항목 안에서 문장 반복, 앞 내용을 가리키는 표현, 원인과 결과의 연결, 끝맺지 않은 설명을 살펴봅니다. 표시된 구절을 함께 읽고 자연스러운지 판단해 주세요.</p><h2>맞춤법·표기 · 자체 점검</h2><p>서술에 자주 쓰는 맞춤법과 띄어쓰기를 점검합니다. 결과에서 해당 구절과 수정 후보를 확인하세요. 문맥에 따라 표기가 달라지는 표현은 ‘확인 필요’로 표시합니다. 날짜 형식(2026.03.01.-2026.08.31.), 서술형 항목의 온점·영문·특수문자·문단 번호를 점검합니다. 단위와 불가피한 표현은 교사가 판단합니다. 전체 맞춤법·문법 검사나 서술의 사실 검증을 대신하지 않습니다.</p>`;
+$('#rule-content').innerHTML=`<h2>기준 자료와 적용 범위</h2><p>교육부가 2026.02.19. 게시한 <a href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=316&boardSeq=105372&lev=0&m=030215" target="_blank" rel="noopener">2026학년도 학교생활기록부 기재요령</a>과 <a href="https://star.moe.go.kr/web/main/index.do" target="_blank" rel="noopener">학교생활기록부 종합지원포털</a>을 원문 확인 경로로 제공합니다. 이 도구는 전체 기재요령을 자동 판정하지 않으며, 아래 선택 기준을 점검합니다. 기준 확인일은 2026.12.03.입니다. 이후 변경 사항과 다른 학년도는 공식 자료를 다시 확인해야 합니다.</p><h2>교과학습 발달상황 · 학년별 자체 점검</h2><table><thead><tr><th>학년</th><th>확인 교과</th></tr></thead><tbody><tr><td>1·2학년</td><td>국어·수학·통합교과(3개 교과군). 바른 생활·슬기로운 생활·즐거운 생활 각각 확인.</td></tr><tr><td>3·4학년</td><td>국어·사회·도덕·수학·과학·체육·음악·미술·영어(9개)</td></tr><tr><td>5·6학년</td><td>국어·사회·도덕·수학·과학·실과·체육·음악·미술·영어(10개)</td></tr></tbody></table><p>단순 목표 나열을 넘어 실제 수행과 구체적인 성장 모습이 담겼는지 교사가 확인합니다. 특수교육 교육과정과 학생별 이수 상황은 별도로 판단해야 합니다.</p><h2>창의적 체험활동 · 봉사활동</h2><p>한 칸에 합쳐진 창체 내용에서 자율·자치활동, 동아리활동, 진로활동 각각의 관련 서술을 찾고, 보이지 않는 영역은 누락으로 판정합니다. (○○부) 동아리명, 영역명 없는 자율자치 활동, 자율자치→동아리→진로의 서술 순서를 함께 활용하는 자체 점검이며 봉사활동 실적도 확인합니다. 대회·수상 관련 단어는 문맥 확인 대상으로 표시합니다. 행사 이름만 바꾸는 우회 기재를 권하지 않습니다. 동아리·스포츠클럽명은 한글을 우선하며 부득이한 경우를 확인하고, 진로활동은 실제 활동과 역할을 살펴봅니다. 봉사활동은 실제 실시·인정된 실적을 대조하며 빈칸을 채우기 위해 실적을 만들지 않습니다.</p><h2>행동특성 및 종합의견 · 자체 점검</h2><p>학습·행동·인성과 학생의 특성이 드러나는 과목 한 가지 이상의 서술을 확인합니다. 체육·미술·음악을 모두 포함할 필요는 없습니다. 부정적인 특성이 있으면 변화 가능성도 함께 살펴봅니다. 종합일람표에 없는 누가기록과의 대조는 점검 항목에서 제외합니다. 관련 활동·특성 표현으로 점검하므로 최종 내용은 원문과 함께 확인하세요.</p><h2>출결상황 · 공식 기준과 학교 자체 기준 구분</h2><p>공식 기재요령의 출결상황(본문 58~59쪽)에서 개근 입력 위치는 ‘특기사항’입니다. 지각·조퇴·결과의 사유 입력 기준은 학교장이 정하며, 10회는 학교에서 정할 수 있는 예시입니다. 이 도구는 기본 10회를 학교 자체 비교값으로 사용합니다. 190일 역시 기본 비교값이므로 학생별 실제 수업일수를 확인하세요. 기타결석·출석인정 결석 등 모든 예외를 자동 판정하지 않습니다.</p><h2>문맥·문장 흐름</h2><p>같은 학생의 같은 서술 항목 안에서 문장 반복, 앞 내용을 가리키는 표현, 원인과 결과의 연결, 끝맺지 않은 설명을 살펴봅니다. 표시된 구절을 함께 읽고 자연스러운지 판단해 주세요.</p><h2>맞춤법·표기 · 자체 점검</h2><p>모든 점검에서 자주 틀리는 낱말, 조사, 의존 명사, 연속 공백 등을 살핍니다. 학교 자체 기준으로 ‘~고,’, ‘~며,’ 등 문장을 연결하는 쉼표는 삭제를 제안합니다. 나열이나 인용인지 문맥을 확인하세요. 결과에서 해당 구절과 수정 후보를 확인하세요. 문맥에 따라 표기가 달라지는 표현은 ‘확인 필요’로 표시합니다. 날짜 형식(2026.03.01.-2026.08.31.), 서술형 항목의 온점·영문·특수문자·문단 번호를 점검합니다. 단위와 불가피한 표현은 교사가 판단합니다. 전체 맞춤법·문법 검사나 서술의 사실 검증을 대신하지 않습니다.</p>`;
 </script><div id="copyright" class="copyright">©t1ssue_Jung</div></body></html>
